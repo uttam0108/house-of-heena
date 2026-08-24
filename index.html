@@ -997,18 +997,68 @@ class="flex flex-wrap gap-5 mt-4">
 
 </div>
 
-        <!-- Filters -->
-        <div class="flex flex-wrap justify-center gap-3 mt-10 mb-12" id="gallery-filters">
+        <!-- MAIN GALLERY CATEGORY CARDS -->
+<div
+    id="gallery-grid"
+    class="columns-1 md:columns-2 lg:columns-4 gap-5 mt-12">
+</div>
 
-            <button class="gallery-filter active" data-filter="all">All</button>
-            <button class="gallery-filter" data-filter="bridal">Bridal</button>
-            <button class="gallery-filter" data-filter="party">Party</button>
-            <button class="gallery-filter" data-filter="hd">HD</button>
-            <button class="gallery-filter" data-filter="hair">Hair</button>
 
-        </div>
+<!-- BRIDAL SUB-CATEGORIES -->
+<section id="gallery-subcategories" class="hidden mt-16">
 
-        <div id="gallery-grid" class="columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4"></div>
+    <div class="text-center mb-10">
+
+        <button
+            type="button"
+            onclick="showMainGalleryCategories()"
+            class="text-amber-400 hover:text-amber-300 text-sm mb-5"
+        >
+            ← Back to Gallery
+        </button>
+
+        <h3
+            id="gallery-subtitle"
+            class="heading-font text-4xl text-white">
+            Bridal Collections
+        </h3>
+
+    </div>
+
+    <div
+        id="gallery-subcategory-grid"
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+    </div>
+
+</section>
+
+
+<!-- CATEGORY PHOTOS -->
+<section id="gallery-photos" class="hidden mt-16">
+
+    <div class="text-center mb-10">
+
+        <button
+            type="button"
+            onclick="showMainGalleryCategories()"
+            class="text-amber-400 hover:text-amber-300 text-sm mb-5"
+        >
+            ← Back to Gallery
+        </button>
+
+        <h3
+            id="gallery-photo-title"
+            class="heading-font text-4xl text-white">
+        </h3>
+
+    </div>
+
+    <div
+    id="gallery-photo-grid"
+    class="columns-1 md:columns-2 lg:columns-3 gap-5">
+</div>
+
+</section>
 
     </div>
 </section>

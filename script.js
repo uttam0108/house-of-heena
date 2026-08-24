@@ -107,79 +107,177 @@ const services = [
 ];
 // ==================== GALLERY ====================
 
-const galleryImages = [
+// MAIN GALLERY CATEGORIES
+const galleryCategories = [
 
     {
-        image: "assets/gallery/bridal/bridal.webp",
-        title: "Royal Bridal",
-        category: "bridal"
+        id: "bridal",
+        title: "Bridal",
+        description: "Timeless bridal transformations",
+        image: "assets/gallery/bridal/bride1.jpeg"
     },
 
     {
-        image: "assets/gallery/party/heena.webp",
-        title: "Party Glam",
-        category: "party"
+        id: "engagement",
+        title: "Engagement",
+        description: "Elegant engagement looks",
+        image: "assets/gallery/engagement/engagement5.jpeg"
     },
 
     {
-        image: "assets/gallery/hd/juhi.webp",
-        title: "HD Makeup",
-        category: "hd"
+        id: "glam",
+        title: "Glam",
+        description: "Statement beauty and glamour",
+        image: "assets/gallery/glam/glam3.jpeg"
     },
 
     {
-        image: "assets/gallery/hd/nisha.webp",
-        title: "Reception Look",
-        category: "hd"
+        id: "party",
+        title: "Party",
+        description: "Party-ready beauty looks",
+        image: "assets/gallery/party/Party3.jpeg"
     },
 
     {
-        image: "assets/gallery/hair/hair.webp",
-        title: "Hair Styling",
-        category: "hair"
-    },
+        id: "portfolio",
+        title: "Portfolio",
+        description: "House of Heena artistry",
+        image: "assets/gallery/portfolio/juhi4.webp"
+    }
 
 ];
-function populateGallery(filter = "all") {
+
+
+// ==================== BRIDAL SUB-CATEGORIES ====================
+
+const bridalCategories = [
+
+    {
+        id: "traditional-muslim-bride",
+        title: "Traditional Muslim Bride",
+        description: "Traditional Muslim bridal artistry",
+        image: "assets/gallery/bridal/Traditional muslim bride/muslim bride.jpeg"
+    },
+
+    {
+        id: "south-indian-bride",
+        title: "South Indian Bride",
+        description: "South Indian bridal transformations",
+        image: "assets/gallery/bridal/South indian bride/south bride.jpeg"
+    },
+
+    {
+        id: "bride",
+        title: "Bride",
+        description: "Signature bridal looks",
+        image: "assets/gallery/bridal/bride1.jpeg"
+    },
+
+    {
+        id: "wedding",
+        title: "Wedding",
+        description: "Beautiful wedding transformations",
+        image: "assets/gallery/bridal/Wedding/Wedding.jpeg"
+    }
+
+];
+
+// GALLERY PHOTOS
+// ==================== GALLERY PHOTOS ====================
+
+const galleryPhotos = {
+
+    // TRADITIONAL MUSLIM BRIDE
+    "traditional-muslim-bride": [
+        "assets/gallery/bridal/Traditional muslim bride/muslim bride.jpeg",
+        "assets/gallery/bridal/Traditional muslim bride/muslim bride1.jpeg",
+        "assets/gallery/bridal/Traditional muslim bride/muslim bride2.jpeg",
+        "assets/gallery/bridal/Traditional muslim bride/muslim bride3.jpeg",
+        "assets/gallery/bridal/Traditional muslim bride/muslim bride4.jpeg"
+    ],
+
+    // SOUTH INDIAN BRIDE
+    "south-indian-bride": [
+        "assets/gallery/bridal/South indian bride/south bride.jpeg"
+    ],
+
+    // BRIDE
+    "bride": [
+        "assets/gallery/bridal/bride1.jpeg",
+        "assets/gallery/bridal/bride2.jpeg",
+        "assets/gallery/bridal/bride3.jpeg",
+        "assets/gallery/bridal/bride4.jpeg"
+    ],
+
+    // WEDDING
+    "wedding": [
+        "assets/gallery/bridal/Wedding/Wedding.jpeg"
+    ],
+
+    "engagement": [
+    "assets/gallery/engagement/engagement.jpeg",
+    "assets/gallery/engagement/engagement1.jpeg",
+    "assets/gallery/engagement/engagement2.jpeg",
+    "assets/gallery/engagement/engagement3.jpeg",
+    "assets/gallery/engagement/engagement4.jpeg",
+    "assets/gallery/engagement/engagement5.jpeg"
+],
+
+"glam": [
+    "assets/gallery/glam/glam1.jpeg",
+    "assets/gallery/glam/glam2.jpeg",
+    "assets/gallery/glam/glam3.jpeg",
+    "assets/gallery/glam/glam4.jpeg",
+    "assets/gallery/glam/glam5.jpeg"
+],
+
+"party": [
+    "assets/gallery/party/heena.webp",
+    "assets/gallery/party/party1.jpeg",
+    "assets/gallery/party/party2.jpeg",
+    "assets/gallery/party/party3.jpeg",
+    "assets/gallery/party/party4.jpeg",
+    "assets/gallery/party/party5.jpeg"
+],
+
+"portfolio": [
+    "assets/gallery/portfolio/portfolio1.jpeg",
+    "assets/gallery/portfolio/portfolio2.jpeg",
+    "assets/gallery/portfolio/portfolio3.webp",
+    "assets/gallery/portfolio/juhi4.webp"
+],
+
+};
+
+// RENDER MAIN CATEGORY CARDS
+function populateGallery() {
 
     const gallery = document.getElementById("gallery-grid");
 
     if (!gallery) return;
 
-    const filteredImages = filter === "all"
-        ? galleryImages
-        : galleryImages.filter(item => item.category === filter);
-
-    currentGalleryImages = filteredImages;
-
-    gallery.innerHTML = filteredImages.map((item, index) => `
+    gallery.innerHTML = galleryCategories.map(item => `
 
         <div
-    class="gallery-card group relative overflow-hidden rounded-[28px] bg-zinc-900 cursor-pointer"
-    onclick="openLightbox(${index})"
->
+            class="gallery-card group relative self-start h-fit overflow-hidden rounded-[28px] bg-zinc-900 cursor-pointer"
+            onclick="openGalleryCategory('${item.id}')"
+        >
 
-            <!-- IMAGE -->
             <img
                 src="${item.image}"
                 alt="${item.title}"
                 loading="lazy"
-                class="gallery-image w-full h-auto object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+                class="gallery-image w-full h-auto object-contain transition-transform duration-700 ease-out group-hover:scale-105"
             >
 
-            <!-- CINEMATIC OVERLAY -->
             <div class="
                 absolute inset-0
                 bg-gradient-to-t
                 from-black/95
-                via-black/20
+                via-black/30
                 to-transparent
-                opacity-0
-                group-hover:opacity-100
-                transition-opacity duration-500
             "></div>
 
-            <!-- GOLD EDGE -->
             <div class="
                 absolute inset-0
                 rounded-[28px]
@@ -188,18 +286,12 @@ function populateGallery(filter = "all") {
                 transition-all duration-500
             "></div>
 
-            <!-- CONTENT -->
             <div class="
                 absolute
                 left-0
                 right-0
                 bottom-0
-                p-6
-                translate-y-5
-                opacity-0
-                group-hover:translate-y-0
-                group-hover:opacity-100
-                transition-all duration-500
+                p-6 pointer-events-auto
             ">
 
                 <p class="
@@ -209,128 +301,312 @@ function populateGallery(filter = "all") {
                     uppercase
                     mb-2
                 ">
-                    ${item.category}
+                    House of Heena
+                </p>
+
+                <h3 class="
+                    heading-font
+                    text-3xl
+                    text-white
+                    mb-2
+                ">
+                    ${item.title}
+                </h3>
+
+                <p class="
+                    text-sm
+                    text-white/70
+                    mb-4
+                ">
+                    ${item.description}
+                </p>
+
+                <div
+    class="
+        inline-flex
+        items-center
+        gap-2
+        text-sm
+        text-white
+        group-hover:text-amber-400
+        transition-colors
+    "
+>
+    Explore Collection
+    <span
+        class="
+            text-amber-400
+            transition-transform
+            duration-300
+            group-hover:translate-x-1
+        "
+    >
+        →
+    </span>
+</div>
+
+            </div>
+
+        </div>
+
+    `).join("");
+
+    if (typeof ScrollTrigger !== "undefined") {
+        ScrollTrigger.refresh();
+    }
+}
+
+
+// OPEN MAIN CATEGORY
+function openGalleryCategory(categoryId) {
+
+    if (categoryId === "bridal") {
+
+        showBridalCategories();
+        return;
+
+    }
+
+    const category = galleryCategories.find(
+        item => item.id === categoryId
+    );
+
+    if (!category) return;
+
+    showGalleryPhotos(
+        categoryId,
+        category.title
+    );
+
+}
+
+
+// SHOW BRIDAL SUB-CATEGORIES
+function showBridalCategories() {
+
+    const gallery = document.getElementById("gallery-grid");
+    const subcategorySection = document.getElementById("gallery-subcategories");
+    const photoSection = document.getElementById("gallery-photos");
+    const subcategoryGrid = document.getElementById("gallery-subcategory-grid");
+    const subtitle = document.getElementById("gallery-subtitle");
+
+    if (!gallery || !subcategorySection || !photoSection || !subcategoryGrid) {
+        console.warn("Gallery subcategory elements not found.");
+        return;
+    }
+
+    gallery.classList.add("hidden");
+    photoSection.classList.add("hidden");
+    subcategorySection.classList.remove("hidden");
+
+    if (subtitle) {
+        subtitle.textContent = "Bridal Collections";
+    }
+
+    subcategoryGrid.innerHTML = bridalCategories.map(item => `
+
+        <div
+            class="gallery-card group relative overflow-hidden rounded-[28px] bg-zinc-900 cursor-pointer"
+            onclick="showGalleryPhotos('${item.id}', '${item.title}')"
+        >
+
+            <img
+                src="${item.image}"
+                alt="${item.title}"
+                loading="lazy"
+                class="gallery-image w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
+            >
+
+            <div class="
+                absolute inset-0
+                bg-gradient-to-t
+                from-black/95
+                via-black/30
+                to-transparent
+            "></div>
+
+            <div class="
+                absolute inset-0
+                rounded-[28px]
+                border border-transparent
+                group-hover:border-amber-400/60
+                transition-all duration-500
+            "></div>
+
+            <div class="
+                absolute
+                left-0
+                right-0
+                bottom-0
+                p-6
+            ">
+
+                <p class="
+                    text-amber-400
+                    text-[10px]
+                    tracking-[3px]
+                    uppercase
+                    mb-2
+                ">
+                    Bridal
                 </p>
 
                 <h3 class="
                     heading-font
                     text-2xl
                     text-white
-                    mb-3
+                    mb-2
                 ">
                     ${item.title}
                 </h3>
 
-                <div class="
-                    inline-flex
-                    items-center
-                    gap-2
+                <p class="
                     text-sm
-                    text-white/80
+                    text-white/70
                 ">
-                    View Look
-                    <span class="text-amber-400">→</span>
-                </div>
+                    ${item.description}
+                </p>
 
-            </div>
-
-            <!-- TOP LABEL -->
-            <div class="
-                absolute
-                top-4
-                left-4
-                px-3
-                py-1.5
-                rounded-full
-                bg-black/40
-                backdrop-blur-md
-                border border-white/10
-                text-[10px]
-                tracking-[2px]
-                uppercase
-                text-white/80
-                opacity-0
-                group-hover:opacity-100
-                transition-opacity duration-500
-            ">
-                House of Heena
             </div>
 
         </div>
 
-    `).join('');
+    `).join("");
 
-    if (typeof ScrollTrigger !== "undefined") {
-        ScrollTrigger.refresh();
-    }
 }
-function initializeGalleryFilters() {
 
-    const buttons = document.querySelectorAll(".gallery-filter");
 
-    buttons.forEach(button => {
+// SHOW PHOTOS
+function showGalleryPhotos(categoryId, title) {
 
-        button.addEventListener("click", () => {
+    const gallery = document.getElementById("gallery-grid");
+    const subcategorySection = document.getElementById("gallery-subcategories");
+    const photoSection = document.getElementById("gallery-photos");
+    const photoGrid = document.getElementById("gallery-photo-grid");
+    const photoTitle = document.getElementById("gallery-photo-title");
 
-            // Prevent unnecessary animation
-            if (button.classList.contains("active")) return;
+    if (!gallery || !subcategorySection || !photoSection || !photoGrid) {
+        console.warn("Gallery photo elements not found.");
+        return;
+    }
 
-            // Update active button
-            buttons.forEach(btn => {
-                btn.classList.remove("active");
-            });
+    gallery.classList.add("hidden");
+    subcategorySection.classList.add("hidden");
+    photoSection.classList.remove("hidden");
 
-            button.classList.add("active");
+    if (photoTitle) {
+        photoTitle.textContent = title;
+    }
 
-            const filter = button.dataset.filter;
+    const photos = galleryPhotos[categoryId] || [];
 
-            const gallery = document.getElementById("gallery-grid");
+    currentGalleryImages = photos.map(image => ({
+        image: image,
+        title: title,
+        category: categoryId
+    }));
 
-            if (!gallery) return;
+    photoGrid.innerHTML = photos.map((image, index) => `
 
-            // Fade existing gallery out
-            gsap.to(".gallery-card", {
-                opacity: 0,
-                y: 20,
-                scale: 0.98,
-                duration: 0.25,
-                stagger: 0.025,
-                ease: "power2.in",
-                onComplete: () => {
+    <div
+        class="
+            group
+            relative
+            mb-5
+            break-inside-avoid
+            overflow-hidden
+            rounded-[24px]
+            bg-black/80
+            border
+            border-white/10
+            cursor-pointer
+            transition-all
+            duration-500
+            hover:border-amber-400/50
+            hover:shadow-[0_0_30px_rgba(251,191,36,0.12)]
+        "
+        onclick="openLightbox(${index})"
+    >
 
-                    // Rebuild gallery
-                    populateGallery(filter);
+        <img
+            src="${image}"
+            alt="${title}"
+            loading="lazy"
+            decoding="async"
+            class="
+                w-full
+                h-auto
+                block
+                object-cover
+                transition-transform
+                duration-700
+                group-hover:scale-105
+            "
+        >
 
-                    // Animate new cards in
-                    gsap.fromTo(
-                        ".gallery-card",
-                        {
-                            opacity: 0,
-                            y: 30,
-                            scale: 0.97
-                        },
-                        {
-                            opacity: 1,
-                            y: 0,
-                            scale: 1,
-                            duration: 0.55,
-                            stagger: 0.07,
-                            ease: "power3.out",
-                            clearProps: "all"
-                        }
-                    );
+        <div
+            class="
+                absolute
+                inset-0
+                bg-gradient-to-t
+                from-black/80
+                via-transparent
+                to-transparent
+                opacity-0
+                group-hover:opacity-100
+                transition-opacity
+                duration-500
+            "
+        ></div>
 
-                    // Recalculate ScrollTrigger positions
-                    if (typeof ScrollTrigger !== "undefined") {
-                        ScrollTrigger.refresh();
-                    }
+    </div>
 
-                }
-            });
+`).join("");
+}
 
-        });
 
-    });
+// BACK TO MAIN GALLERY
+function showMainGalleryCategories() {
+
+    const gallery = document.getElementById("gallery-grid");
+    const subcategorySection = document.getElementById("gallery-subcategories");
+    const photoSection = document.getElementById("gallery-photos");
+
+    if (gallery) {
+        gallery.classList.remove("hidden");
+    }
+
+    if (subcategorySection) {
+        subcategorySection.classList.add("hidden");
+    }
+
+    if (photoSection) {
+        photoSection.classList.add("hidden");
+    }
+
+}
+
+
+// BACK TO BRIDAL
+function showGallerySubcategories() {
+
+    const gallery = document.getElementById("gallery-grid");
+    const subcategorySection = document.getElementById("gallery-subcategories");
+    const photoSection = document.getElementById("gallery-photos");
+
+    if (gallery) {
+        gallery.classList.add("hidden");
+    }
+
+    if (subcategorySection) {
+        subcategorySection.classList.remove("hidden");
+    }
+
+    if (photoSection) {
+        photoSection.classList.add("hidden");
+    }
+
+    showBridalCategories();
 
 }
 function renderLightbox(index) {
@@ -789,10 +1065,69 @@ const teamMembers = [
             "Freelance Makeup Artist",
 
         image:
-            "assets/team/heena.webp"
+            "assets/gallery/artist/heena1.webp"
     }
 
 ];
+// =====================================================
+// POPULATE ARTISTS
+// =====================================================
+
+function populateTeam() {
+
+    const container = document.getElementById("team-grid");
+
+    if (!container) return;
+
+    container.innerHTML = teamMembers.map((artist, index) => `
+
+        <article
+            class="group relative overflow-hidden rounded-[28px] bg-zinc-900 border border-white/10 cursor-pointer transition-all duration-500 hover:border-amber-400/50 hover:-translate-y-2"
+            onclick="showArtistProfile(${index})"
+        >
+
+            <div class="relative overflow-hidden">
+
+                <img
+                    src="${artist.image}"
+                    alt="${artist.name}"
+                    loading="lazy"
+                    decoding="async"
+                    class="w-full h-auto block object-cover transition-transform duration-700 group-hover:scale-105"
+                >
+
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+
+            </div>
+
+            <div class="p-6">
+
+                <p class="text-amber-400 text-[10px] tracking-[3px] uppercase mb-2">
+                    ${artist.role}
+                </p>
+
+                <h3 class="heading-font text-2xl text-white mb-2">
+                    ${artist.name}
+                </h3>
+
+                <p class="text-sm text-white/60">
+                    ${artist.specialty}
+                </p>
+
+                <div class="mt-4 text-sm text-amber-400">
+                    View Artist →
+                </div>
+
+            </div>
+
+        </article>
+
+    `).join("");
+
+    if (typeof ScrollTrigger !== "undefined") {
+        ScrollTrigger.refresh();
+    }
+}
 // =====================================================
 // CLIENT REVIEWS
 // =====================================================
@@ -1117,184 +1452,186 @@ document.addEventListener(
 );
 
 
-// =====================================================
-// POPULATE TEAM
-// =====================================================
+function updateBookingTimeOptions() {
+    const dateInput = document.getElementById("booking-date");
+    const timeInput = document.getElementById("booking-time");
 
-function populateTeam() {
+    if (!dateInput || !timeInput) return;
 
-    const container =
-        document.getElementById("team-grid");
+    const selectedDate = dateInput.value;
 
-    if (!container) return;
+    // Clear existing options
+    timeInput.innerHTML = "";
 
+    // Default option
+    const defaultOption = document.createElement("option");
+    defaultOption.value = "";
+    defaultOption.textContent = "Select a time";
+    defaultOption.disabled = true;
+    defaultOption.selected = true;
+    timeInput.appendChild(defaultOption);
 
-    container.innerHTML =
-        teamMembers.map((member, index) => `
+    if (!selectedDate) return;
 
-        <div class="group">
+    const now = new Date();
 
-            <!-- IMAGE -->
+    // Today's date in YYYY-MM-DD format
+    const todayDate =
+        now.getFullYear() +
+        "-" +
+        String(now.getMonth() + 1).padStart(2, "0") +
+        "-" +
+        String(now.getDate()).padStart(2, "0");
 
-            <div class="
-                aspect-square
-                bg-zinc-800
-                rounded-3xl
-                overflow-hidden
-                mb-4
-                relative
-                cursor-pointer
-            ">
+    const isToday = selectedDate === todayDate;
 
-                <img
-                    src="${member.image}"
-                    class="
-                        w-full
-                        h-full
-                        object-cover
-                        group-hover:scale-110
-                        transition-transform
-                        duration-700
-                    "
-                    alt="${member.name}"
-                >
+    // Current time in minutes
+    const currentMinutes =
+        now.getHours() * 60 + now.getMinutes();
 
-                <div class="
-                    absolute
-                    inset-0
-                    bg-gradient-to-t
-                    from-black/90
-                    via-transparent
-                    to-transparent
-                "></div>
+    // Studio hours: 10:00 AM – 8:00 PM
+    const openingMinutes = 10 * 60;
+    const closingMinutes = 20 * 60;
 
-            </div>
+    let availableCount = 0;
 
+    for (
+        let minutes = openingMinutes;
+        minutes <= closingMinutes;
+        minutes += 30
+    ) {
+        // IMPORTANT:
+        // If selected date is TODAY,
+        // hide every appointment time that has already passed.
+        if (isToday && minutes <= currentMinutes) {
+            continue;
+        }
 
-            <!-- ARTIST DETAILS -->
+        const hours = Math.floor(minutes / 60);
+        const mins = minutes % 60;
 
-            <div class="px-1">
+        const option = document.createElement("option");
 
-                <div class="
-                    text-[10px]
-                    tracking-[3px]
-                    uppercase
-                    text-amber-400
-                    mb-2
-                ">
-                    ${member.role}
-                </div>
+        // Value stored as 24-hour time
+        option.value =
+            String(hours).padStart(2, "0") +
+            ":" +
+            String(mins).padStart(2, "0");
 
+        // Display as 12-hour time
+        const displayHours =
+            hours > 12
+                ? hours - 12
+                : hours === 0
+                ? 12
+                : hours;
 
-                <div class="
-                    heading-font
-                    text-2xl
-                    text-white
-                    mb-2
-                ">
-                    ${member.name}
-                </div>
+        const ampm = hours >= 12 ? "PM" : "AM";
 
+        option.textContent =
+            displayHours +
+            ":" +
+            String(mins).padStart(2, "0") +
+            " " +
+            ampm;
 
-                <div class="
-                    text-sm
-                    text-white/50
-                    mb-4
-                ">
-                    ${member.specialty}
-                </div>
+        timeInput.appendChild(option);
 
+        availableCount++;
+    }
 
-                <!-- VIEW ARTIST BUTTON -->
+    // No remaining times today
+    if (availableCount === 0) {
+        const noTimeOption = document.createElement("option");
 
-                <button
-                    type="button"
-                    onclick="showArtistProfile(${index})"
-                    class="
-                        view-artist-btn
-                        inline-flex
-                        items-center
-                        gap-2
-                        text-sm
-                        text-white/80
-                        hover:text-amber-400
-                        transition-colors
-                        duration-300
-                        cursor-pointer
-                        bg-transparent
-                        border-0
-                        p-0
-                    "
-                >
+        noTimeOption.value = "";
+        noTimeOption.textContent =
+            "No appointment times available today";
+        noTimeOption.disabled = true;
+        noTimeOption.selected = true;
 
-                    View Artist
-
-                    <span class="
-                        text-amber-400
-                        transition-transform
-                        duration-300
-                    ">
-                        →
-                    </span>
-
-                </button>
-
-            </div>
-
-        </div>
-
-    `).join("");
-
+        timeInput.appendChild(noTimeOption);
+    }
 }
 // Booking Modal
+
 let bookingModalOpen = false;
 
 function showBookingModal() {
 
-    const modal = document.getElementById('booking-modal');
+    const modal = document.getElementById("booking-modal");
 
     if (modal) {
 
-        modal.classList.remove('hidden');
-        modal.classList.add('flex');
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
 
         bookingModalOpen = true;
+
         const bookingForm =
-    document.getElementById("booking-form");
+            document.getElementById("booking-form");
 
-const bookingSuccess =
-    document.getElementById("booking-success");
-
-
-if (bookingForm) {
-    bookingForm.classList.remove("hidden");
-}
+        const bookingSuccess =
+            document.getElementById("booking-success");
 
 
-if (bookingSuccess) {
-    bookingSuccess.classList.add("hidden");
-}
+        if (bookingForm) {
+            bookingForm.classList.remove("hidden");
+        }
+
+
+        if (bookingSuccess) {
+            bookingSuccess.classList.add("hidden");
+        }
+
 
         // Prevent customers from selecting a past date
-        const dateInput = document.getElementById("booking-date");
+        const dateInput =
+            document.getElementById("booking-date");
+
 
         if (dateInput) {
 
             const today = new Date();
 
-            const year = today.getFullYear();
-            const month = String(today.getMonth() + 1).padStart(2, "0");
-            const day = String(today.getDate()).padStart(2, "0");
+            const year =
+                today.getFullYear();
 
-            dateInput.min = `${year}-${month}-${day}`;
+            const month =
+                String(today.getMonth() + 1).padStart(2, "0");
+
+            const day =
+                String(today.getDate()).padStart(2, "0");
+
+
+            dateInput.min =
+                `${year}-${month}-${day}`;
+
+
+            // Update available appointment times
+            updateBookingTimeOptions();
+
+
+            // Update times whenever the customer changes the date
+            dateInput.onchange =
+                updateBookingTimeOptions;
         }
-    }
-}
+
+    } // closes if (modal)
+
+} // IMPORTANT: closes showBookingModal()
+
+
 function hideBookingModal() {
-    const modal = document.getElementById('booking-modal');
+
+    const modal =
+        document.getElementById("booking-modal");
+
     if (modal) {
-        modal.classList.add('hidden');
-        modal.classList.remove('flex');
+
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+
         bookingModalOpen = false;
     }
 }
@@ -1304,58 +1641,226 @@ function handleBooking(e) {
     e.preventDefault();
 
     const name =
-    document.getElementById("booking-name").value.trim();
+        document.getElementById("booking-name").value.trim();
 
-const phone =
-    document.getElementById("booking-phone").value.trim();
+    const phone =
+        document.getElementById("booking-phone").value.trim();
 
-const service =
-    document.getElementById("booking-service").value;
+    const service =
+        document.getElementById("booking-service").value;
 
-const artist =
-    document.getElementById("booking-artist").value;
+    const artist =
+        document.getElementById("booking-artist").value;
 
-const date =
-    document.getElementById("booking-date").value;
+    const date =
+        document.getElementById("booking-date").value;
 
-const time =
-    document.getElementById("booking-time").value;
+    const time =
+        document.getElementById("booking-time").value;
 
-const notes =
-    document.getElementById("booking-message").value.trim();
+    const notes =
+        document.getElementById("booking-message").value.trim();
+
+
+    // ==========================================
+    // REQUIRED FIELDS
+    // ==========================================
+
     if (!name || !phone || !service || !artist || !date || !time) {
-    alert("Please complete all required fields.");
+
+        alert("Please complete all required fields.");
+
+        return;
+    }
+
+
+    // ==========================================
+    // PHONE VALIDATION
+    // ==========================================
+
+    if (!/^[6-9]\d{9}$/.test(phone)) {
+
+        alert("Please enter a valid 10-digit mobile number.");
+
+        return;
+    }
+
+
+    // ==========================================
+    // TIME VALIDATION
+    // ==========================================
+
+    // ==========================================
+// TIME PARSING
+// Supports: 10:00 AM / 10:30 AM / 2:00 PM etc.
+// ==========================================
+
+function convertTimeToMinutes(timeString) {
+
+    const match = timeString
+        .trim()
+        .match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+
+    if (!match) {
+        return null;
+    }
+
+    let hours = parseInt(match[1], 10);
+    const minutes = parseInt(match[2], 10);
+    const period = match[3].toUpperCase();
+
+    if (hours < 1 || hours > 12 || minutes < 0 || minutes > 59) {
+        return null;
+    }
+
+    // Convert 12-hour time → 24-hour time
+
+    if (period === "AM") {
+
+        if (hours === 12) {
+            hours = 0;
+        }
+
+    } else {
+
+        if (hours !== 12) {
+            hours += 12;
+        }
+    }
+
+    return hours * 60 + minutes;
+}
+
+
+const selectedMinutes = convertTimeToMinutes(time);
+
+if (selectedMinutes === null) {
+
+    alert("Please select a valid appointment time.");
+
     return;
 }
-const [hours, minutes] = time.split(":").map(Number);
-const selectedMinutes = hours * 60 + minutes;
 
-const openingTime = 10 * 60;
-const closingTime = 20 * 60;
+// Prevent booking a past time on today's date
+const selectedDateObj = new Date(date + "T00:00:00");
 
-if (
-    selectedMinutes < openingTime ||
-    selectedMinutes > closingTime ||
-    minutes % 30 !== 0
-) {
-    alert("Please select an appointment time between 10:00 AM and 8:00 PM.");
-    return;
+const now = new Date();
+
+const todayDateOnly = new Date(
+    now.getFullYear(),
+    now.getMonth(),
+    now.getDate()
+);
+
+const selectedDateOnly = new Date(
+    selectedDateObj.getFullYear(),
+    selectedDateObj.getMonth(),
+    selectedDateObj.getDate()
+);
+
+if (selectedDateOnly.getTime() === todayDateOnly.getTime()) {
+
+    const currentMinutes =
+        now.getHours() * 60 + now.getMinutes();
+
+    if (selectedMinutes <= currentMinutes) {
+
+        alert(
+            "Please select a future appointment time. The selected time has already passed."
+        );
+
+        return;
+    }
+}
+    // Studio opening / closing time
+
+    const openingTime = 10 * 60; // 10:00 AM
+    const closingTime = 20 * 60; // 8:00 PM
+
+
+    // Must be within business hours
+
+    if (
+        selectedMinutes < openingTime ||
+        selectedMinutes > closingTime ||
+        selectedMinutes % 30 !== 0
+    ) {
+
+        alert(
+            "Please select an appointment time between 10:00 AM and 8:00 PM."
+        );
+
+        return;
+    }
+
+
+    // ==========================================
+    // DATE VALIDATION
+    // ==========================================
+
+    const today = new Date();
+
+    const todayYear = today.getFullYear();
+
+    const todayMonth =
+        String(today.getMonth() + 1).padStart(2, "0");
+
+    const todayDay =
+        String(today.getDate()).padStart(2, "0");
+
+    const todayString =
+        `${todayYear}-${todayMonth}-${todayDay}`;
+
+
+    // ==========================================
+// SAME-DAY PAST TIME VALIDATION
+// ==========================================
+
+if (date === todayString) {
+
+    const currentMinutes =
+        today.getHours() * 60 +
+        today.getMinutes();
+
+    if (selectedMinutes <= currentMinutes) {
+
+        alert(
+            "This time has already passed today. Please select a later appointment time."
+        );
+
+        return;
+    }
 }
 
-if (!/^[6-9]\d{9}$/.test(phone)) {
+    // ==========================================
+    // FORMAT DATE
+    // ==========================================
 
-    alert("Please enter a valid 10-digit mobile number.");
-    return;
+    const [year, month, day] =
+        date.split("-").map(Number);
 
-}
-const formattedDate = new Date(date).toLocaleDateString("en-IN", {
-    day: "2-digit",
-    month: "short",
-    year: "numeric"
-});
-    const message =
+    const selectedDate =
+        new Date(year, month - 1, day);
 
-`Hello House of Heena,
+    const formattedDate =
+        selectedDate.toLocaleDateString("en-IN", {
+            day: "2-digit",
+            month: "short",
+            year: "numeric"
+        });
+
+
+    // ==========================================
+    // FORMAT TIME AS AM / PM
+    // ==========================================
+
+    const formattedTime = time;
+
+    // ==========================================
+    // WHATSAPP MESSAGE
+    // ==========================================
+
+    const message = `Hello House of Heena,
 
 I would like to book an appointment.
 
@@ -1371,7 +1876,7 @@ Preferred Artist: ${artist}
 
 Preferred Date: ${formattedDate}
 
-Preferred Time: ${time}
+Preferred Time: ${formattedTime}
 
 Additional Notes:
 ${notes || "None"}
@@ -1381,57 +1886,66 @@ ${notes || "None"}
 Please confirm my appointment.
 
 Thank you.`;
+
+
     const whatsappNumber = "916299534330";
 
-const whatsappURL =
-    `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+    const whatsappURL =
+        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
 
-/* ==========================================
-   OPEN WHATSAPP
-========================================== */
+    // ==========================================
+    // OPEN WHATSAPP
+    // ==========================================
 
-window.open(whatsappURL, "_blank");
-
-
-/* ==========================================
-   SHOW BOOKING SUCCESS STATE
-========================================== */
-
-const bookingForm =
-    document.getElementById("booking-form");
-
-const bookingSuccess =
-    document.getElementById("booking-success");
-
-const successWhatsapp =
-    document.getElementById("booking-success-whatsapp");
+    window.open(whatsappURL, "_blank");
 
 
-if (bookingForm) {
-    bookingForm.classList.add("hidden");
-}
+    // ==========================================
+    // SHOW SUCCESS STATE
+    // ==========================================
+
+    const bookingForm =
+        document.getElementById("booking-form");
+
+    const bookingSuccess =
+        document.getElementById("booking-success");
+
+    const successWhatsapp =
+        document.getElementById("booking-success-whatsapp");
 
 
-if (bookingSuccess) {
-    bookingSuccess.classList.remove("hidden");
-}
+    if (bookingForm) {
+
+        bookingForm.classList.add("hidden");
+
+    }
 
 
-if (successWhatsapp) {
-    successWhatsapp.href = whatsappURL;
-}
+    if (bookingSuccess) {
+
+        bookingSuccess.classList.remove("hidden");
+
+    }
 
 
-/* ==========================================
-   RESET FORM
-========================================== */
+    if (successWhatsapp) {
 
-if (bookingForm) {
-    bookingForm.reset();
-}
+        successWhatsapp.href = whatsappURL;
+
+    }
 
 
+    // ==========================================
+    // RESET FORM
+    // ==========================================
+
+    if (bookingForm) {
+
+        bookingForm.reset();
+
+    }
 /* ==========================================
    END HANDLE BOOKING
 ========================================== */
@@ -1504,6 +2018,8 @@ document.getElementById("book-service-btn").addEventListener("click", () => {
     });
 
 });
+
+
 // Voice Assistant
 function toggleVoiceAssistant() {
     const panel = document.getElementById('voice-assistant-panel');
@@ -1766,8 +2282,6 @@ function initializeWebsite() {
     populateServices();
     populateGallery();
     animateGalleryCards();
-
-    initializeGalleryFilters();
     const lightboxClose = document.getElementById("lightbox-close");
 
 if (lightboxClose) {
