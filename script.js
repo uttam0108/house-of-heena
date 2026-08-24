@@ -170,7 +170,7 @@ const bridalCategories = [
         id: "bride",
         title: "Bride",
         description: "Signature bridal looks",
-        image: "assets/gallery/bridal/bride1.jpeg"
+        image: "assets/gallery/bridal/Bride1.jpeg"
     },
 
     {
@@ -203,10 +203,10 @@ const galleryPhotos = {
 
     // BRIDE
     "bride": [
-        "assets/gallery/bridal/bride1.jpeg",
-        "assets/gallery/bridal/bride2.jpeg",
-        "assets/gallery/bridal/bride3.jpeg",
-        "assets/gallery/bridal/bride4.jpeg"
+        "assets/gallery/bridal/Bride1.jpeg",
+        "assets/gallery/bridal/Bride2.jpeg",
+        "assets/gallery/bridal/Bride3.jpeg",
+        "assets/gallery/bridal/Bride4.jpeg"
     ],
 
     // WEDDING
