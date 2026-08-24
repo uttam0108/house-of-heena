@@ -114,7 +114,7 @@ const galleryCategories = [
         id: "bridal",
         title: "Bridal",
         description: "Timeless bridal transformations",
-        image: "assets/gallery/bridal/bride1.jpeg"
+        image: "assets/gallery/bridal/bridal.webp"
     },
 
     {
