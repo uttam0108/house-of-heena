@@ -142,7 +142,7 @@ const galleryCategories = [
         id: "portfolio",
         title: "Portfolio",
         description: "House of Heena artistry",
-        image: "assets/gallery/portfolio/juhi4.webp"
+        image: "assets/gallery/portfolio/portfolio3.webp"
     }
 
 ];
@@ -232,12 +232,11 @@ const galleryPhotos = {
 ],
 
 "party": [
-    "assets/gallery/party/heena.webp",
-    "assets/gallery/party/party1.jpeg",
-    "assets/gallery/party/party2.jpeg",
-    "assets/gallery/party/party3.jpeg",
-    "assets/gallery/party/party4.jpeg",
-    "assets/gallery/party/party5.jpeg"
+    "assets/gallery/party/Party.jpeg",
+    "assets/gallery/party/Party2.jpeg",
+    "assets/gallery/party/Party3.jpeg",
+    "assets/gallery/party/Party5.jpeg",
+    "assets/gallery/party/Party6.jpeg"
 ],
 
 "portfolio": [
