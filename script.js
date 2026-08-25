@@ -25,7 +25,7 @@ const services = [
         "assets/services/bridal/bride2.webp"
     ],
 
-    desc: "Timeless bridal artistry for weddings, receptions, and unforgettable celebrations.",
+    desc: "Luxury bridal makeup in Patna for weddings, receptions, and special celebrations, tailored to create an elegant, long-lasting bridal look.",
 
     duration: "3–4 Hours",
 
@@ -45,7 +45,7 @@ const services = [
         "assets/services/hair/hair2.webp"
     ],
 
-    desc: "Elegant hairstyles designed to perfectly complement your bridal and party look.",
+    desc: "Professional hair styling in Patna for bridal, party, reception and special occasions, creating elegant hairstyles tailored to complement your complete look.",
 
     duration: "1–2 Hours",
 
@@ -66,7 +66,7 @@ const services = [
         "assets/services/outfit/outfit5.webp"
     ],
 
-    desc: "Premium bridal and occasion wear available to complete your perfect look.",
+    desc: "Premium bridal and occasion outfit rental in Patna, offering elegant looks for weddings, receptions, parties and special celebrations.",
 
     duration: "Flexible",
 
@@ -82,7 +82,7 @@ const services = [
         "assets/services/portfolioshoot/portfolio.webp"
     ],
 
-    desc: "A professionally designed studio space for bridal, fashion and portfolio photoshoots.",
+    desc: "Professional portfolio studio in Patna for bridal, fashion, beauty and creative photoshoots, designed to showcase your look with confidence.",
 
     duration: "By Appointment",
 
@@ -98,7 +98,7 @@ const services = [
         "assets/services/academy/academy.webp"
     ],
 
-    desc: "Professional makeup training with practical learning for aspiring beauty artists.",
+    desc: "Professional makeup academy in Patna offering practical beauty training for aspiring makeup artists who want to develop professional skills and build a career in the beauty industry.",
 
     duration: "Professional Courses",
 
