@@ -1,2489 +1,343 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <meta
-    name="description"
-    content="House of Heena is a luxury beauty studio and makeup academy in Patna offering bridal makeup, HD makeup, hairstyling, outfit rental and professional makeup training."
->
-
-    <meta
-        name="robots"
-        content="index, follow"
-    >
-
-    <meta
-        name="author"
-        content="House of Heena"
-    >
-
-    <meta
-        name="theme-color"
-        content="#0a0a0a"
-    >
-
-    <title>
-    House of Heena | Luxury Beauty Studio in Phulwari Sharif, Patna
-</title>
-    <link rel="canonical" href="https://houseofheena.com/">
-
-    <!-- Favicon -->
-    <link
-        rel="icon"
-        type="image/webp"
-        href="assets/logo.webp"
-    >
-
-    <!-- Open Graph / Social Sharing -->
-    <meta
-    property="og:title"
-    content="House of Heena | Luxury Beauty Studio in Phulwari Sharif, Patna"
->
-<meta
-    property="og:url"
-    content="https://houseofheena.com/"
->
-
-<meta
-    property="og:image"
-    content="https://houseofheena.com/assets/logo.webp"
->
-    <meta
-    property="og:description"
-    content="House of Heena is a luxury beauty studio in Phulwari Sharif, Patna offering bridal makeup, hairstyling, beauty services, outfit rental and professional makeup training."
->
-
-    <meta
-        property="og:type"
-        content="website"
-    >
-
-    <meta
-        property="og:site_name"
-        content="House of Heena"
-    >
-
-    <!-- Twitter / X Sharing -->
-    <meta
-        name="twitter:card"
-        content="summary"
-    >
-
-    <meta
-    name="twitter:title"
-    content="House of Heena | Luxury Beauty Studio in Phulwari Sharif, Patna"
->
-
-    <meta
-    name="twitter:description"
-    content="House of Heena is a luxury beauty studio in Phulwari Sharif, Patna offering bridal makeup, hairstyling, beauty services, outfit rental and professional makeup training."
->
-<meta
-    name="twitter:image"
-    content="https://houseofheena.com/assets/logo.webp"
->
-    <!-- Tailwind -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Font Awesome -->
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    >
-
-    <!-- Google Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
-        rel="stylesheet"
-    >
-
-    <!-- GSAP -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-
-    <!-- Main Styles -->
-    <link
-        rel="stylesheet"
-        href="style.css"
-    >
-    <!-- HOUSE OF HEENA - LOCAL BUSINESS STRUCTURED DATA -->
-<script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "BeautySalon",
-    "name": "House of Heena",
-    "url": "https://houseofheena.com/",
-"logo": "https://houseofheena.com/assets/logo.webp",
-    "description": "Luxury beauty studio and academy in Patna offering bridal makeup, HD makeup, party makeup, hairstyling, outfit rentals, portfolio studio experiences and professional makeup training.",
-    "telephone": "+91 6299534330",
-    "image": "https://houseofheena.com/assets/logo.webp",
-    "priceRange": "$$",
-    "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Chunauti Kuan, Khagaul Road, NH-139, Muskan Market, 2nd Floor, Near Central Bank",
-        "addressLocality": "Phulwari Sharif",
-        "addressRegion": "Bihar",
-        "postalCode": "801505",
-        "addressCountry": "IN"
-    },
-    "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-        ],
-        "opens": "10:00",
-        "closes": "20:00"
-    },
-    "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "House of Heena Beauty Services",
-        "itemListElement": [
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Bridal Makeup"
-                }
-            },
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "HD Makeup"
-                }
-            },
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Party Makeup"
-                }
-            },
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Hair Styling"
-                }
-            },
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Outfit Rental"
-                }
-            },
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Portfolio Studio"
-                }
-            },
-            {
-                "@type": "Offer",
-                "itemOffered": {
-                    "@type": "Service",
-                    "name": "Makeup Academy"
-                }
-            }
-        ]
-    }
+<!doctype html> <html lang="en-IN"> <head> <meta charset="utf-8" /> <meta name="viewport" content="width=device-width, initial-scale=1" /> <link rel="preload" href="assets/optimized/poster-small.avif" as="image" type="image/avif" media="(max-width:560px)" fetchpriority="high" /><link rel="preload" href="assets/optimized/poster.avif" as="image" type="image/avif" media="(min-width:561px)" fetchpriority="high" /><link rel="preload" href="assets/optimized/playfair-display700.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="assets/optimized/inter.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="assets/optimized/playfair-display.woff2" as="font" type="font/woff2" crossorigin /><style>@font-face{font-family: Display;src: url(assets/optimized/playfair-display.woff2);font-display: swap}
+@font-face{font-family: Display;src: url(assets/optimized/playfair-display700.woff2);font-weight: 700;font-display: swap}
+@font-face{font-family: Inter;src: url(assets/optimized/inter.woff2);font-weight: 100 900;font-display: swap}
+:root{color-scheme: dark;--gold: #d4af37;--light: #f0d98c;--amber: #fbbf24;--edge: #d4af3759;--bar: 88px;--pad: max(5vw,(100vw - 1232px)/2);--metal: linear-gradient(90deg,var(--gold),var(--light),var(--gold));scroll-behavior: smooth;scroll-padding-top: calc(var(--bar) + 16px)}
+*{box-sizing: border-box}
+[hidden]{display: none !important}
+body{margin: 0;background: #000;color: #fff;font: 16px/1.6 Inter,sans-serif}
+body:has(dialog[open]){overflow: hidden}
+button,a{font: inherit;color: inherit;background: none;border: 0;padding: 0;cursor: pointer;text-decoration: none;transition: transform 0.28s,color 0.28s,background-color 0.28s,border-color 0.28s}
+a:hover,button:hover,[aria-current],b,small,.split button,.tags,.pills svg,.stats strong,#terms,footer b{color: var(--amber)}
+:focus-visible{outline: 3px solid #ffd65a;outline-offset: 3px}
+.skip{position: fixed;top: -100px;z-index: 100;background: #000;padding: 12px}
+.skip:focus{top: 0}
+img,video{display: block;width: 100%;object-fit: cover}
+svg{width: 1.25em;height: 1.25em;fill: none;stroke: currentColor;stroke-width: 1.8;stroke-linejoin: round;stroke-linecap: round;flex-shrink: 0}
+h1,h2,h3,.brand,.collection > span,.card span,.artist strong{font: 400 1em/1.14 Display,Georgia,serif;margin: 0}
+h2{font-size: clamp(37px,4.5vw,60px);margin: 24px 0 16px}
+h3,.artist strong{font-size: clamp(25px,2.2vw,32px);margin: 16px 0}
+p,address,blockquote{color: #d4d4d8;font-style: normal;line-height: 1.8}
+p{max-width: 68ch}
+header,nav,.brand,.actions,.controls,.pills,.trust,.stats,.split,#filters,#thumbs,.tags,.chat{display: flex;align-items: center;gap: 14px}
+.gold,.line,.round,.badge,.pills button,.trust span,#filters button{display: inline-flex;align-items: center;justify-content: center;gap: 10px;padding: 0 24px;min-height: 50px;border-radius: 16px;background: #ffffff0d;border: 1px solid var(--edge);font-weight: 500}
+.gold,#filters [aria-pressed="true"]{background: linear-gradient(110deg,#ffda73,var(--amber),#f5a812);color: #100c03;font-weight: 600;border-color: transparent}
+.gold:hover,.line:hover,.round:hover,#filters button:hover,.pills button:hover{color: #080808;background: #ffd65a;transform: translateY(-3px);box-shadow: 0 10px 26px #d4af3726}
+.pills button:hover svg{color: inherit}
+.round{padding: 0;min-height: 44px;width: 44px;border-radius: 50%;font-size: 20px;flex: none}
+.badge,.tagline,.package small,.artist small,#kind{color: #fcd34d;text-transform: uppercase;letter-spacing: 3px;font: 500 12px/1.6 Inter,sans-serif}
+.badge{min-height: 38px;border-radius: 32px;letter-spacing: 3px}
+.badge:before{content: "";width: 8px;height: 8px;border-radius: 50%;background: var(--amber);flex: none}
+header{position: sticky;top: 0;z-index: 12;background: #0a0a0af5;height: var(--bar);padding: 0 var(--pad);justify-content: space-between;border-bottom: 1px solid var(--edge)}
+#progress{transform: scaleX(0);position: absolute;inset: 0 0 auto;height: 3px;transform-origin: left;background: var(--metal);box-shadow: 0 0 12px #d4af37aa}
+.brand{font-weight: 700;font-size: clamp(19px,1.7vw,24px);letter-spacing: 0.21em;text-transform: uppercase;white-space: nowrap;gap: 12px}
+.brand img{width: 48px;height: auto}
+.monogram{font: 700 56px/1 Georgia,serif;color: var(--gold);text-shadow: 0 0 15px #d4af3777;letter-spacing: 0}
+.brand b,h1 b{background: var(--metal);background-clip: text;color: transparent}
+.brand small{display: block;font: 500 0.5em/1.45 Inter,sans-serif;letter-spacing: 0.19em;margin-top: 5px;color: var(--gold)}
+nav{font-size: 14px;font-weight: 500;gap: 1.65vw}
+nav a{padding: 10px 0}
+nav [aria-current]{box-shadow: 0 2px var(--gold)}
+header > .gold{background: #fff;color: #000;border-radius: 30px;padding: 0 20px}
+header > .gold:hover{background: var(--amber)}
+#menu,#nav button,.dock{display: none}
+#hero{isolation: isolate;position: relative;min-height: calc(100svh - var(--bar));display: flex;align-items: center;background: radial-gradient(ellipse at 23% 26%,#30220d66,transparent 44%),#040404}
+.film,.film:after,.film > *,.film .poster{position: absolute;inset: 0;height: 100%}
+.film{left: auto;width: min(61%,1120px);z-index: -1}
+.film > *,.film .poster{object-position: 50% 29%}
+.film video:not(.ready){visibility: hidden}
+.film:after{content: "";background: linear-gradient(90deg,#040404 0%,#040404db 12%,transparent 50%),linear-gradient(0deg,#0008,transparent 24%)}
+.intro{width: min(52%,calc(625px + var(--pad)));padding: 46px 0 62px var(--pad)}
+h1{font-size: clamp(54px,5.6vw,84px);line-height: 1;letter-spacing: 0.015em;text-transform: uppercase;font-weight: 700;margin: 24px 0 20px}
+h1 b{display: block;line-height: 1.12;width: fit-content;letter-spacing: 0.05em}
+.intro h2{font-size: clamp(20px,1.7vw,26px);margin: 0}
+.intro p{font-size: clamp(15px,1.15vw,18px);margin: 14px 0 20px}
+.pills,.trust,.actions,.tags,#filters,#thumbs{flex-wrap: wrap;gap: 10px}
+.pills button{font-size: 14px;min-height: 44px;padding: 0 16px;border-radius: 28px;border-color: #ffffff2e}
+.tagline{margin: 22px 0 14px}
+.actions .line,.actions .gold{min-height: 54px}
+.trust{margin: 20px 0}
+.trust span{padding: 6px 11px;min-height: 32px;border-radius: 12px;font-size: 12px;color: #ffe49b;background: #15110dd9}
+.stats{gap: clamp(16px,3vw,54px);font-size: 13px;color: #ddd;text-align: center}
+.stats strong{display: block;font: 600 clamp(25px,2.4vw,36px)/1.25 Inter,sans-serif}
+.scroll{position: absolute;bottom: 16px;left: 48%;letter-spacing: 3px;text-transform: uppercase;font-size: 11px}
+#hero .controls{position: absolute;bottom: 32px;right: max(var(--pad),206px);font-size: 13px;letter-spacing: 0.12em}
+#hero .round,.close{background: #000b}
+#hero .round:hover,.close:hover{color: var(--amber)}
+#play{font-size: 14px}
+main > section:not(#hero){padding: clamp(70px,7vw,104px) var(--pad);background: #09090b;text-align: center;border-top: 1px solid #ffffff0d}
+main #services,main #team,main #location{background: #18181b}
+.heading{margin: 0 auto 44px}
+.heading p,.call p,#pricing > p,details p,.rating{margin: 18px auto 0}
+.heading p{font-size: clamp(16px,1.4vw,18px)}
+.grid,.duo,.mosaic{display: grid;grid-template-columns: repeat(3,minmax(0,1fr));gap: 28px;text-align: left}
+article,.collection,.artist,details,.call,#photos button,.mosaic button{border-radius: 28px;border: 1px solid #ffffff24;background: linear-gradient(135deg,#222225,#101012);overflow: hidden;transition: transform 0.38s,border-color 0.38s,box-shadow 0.38s}
+article,.call,details{padding: clamp(22px,2.1vw,36px)}
+article:hover,.collection:hover,.artist:hover,details:hover,.mosaic button:hover,#photos button:hover{border-color: var(--gold);box-shadow: 0 18px 44px #0006,0 0 28px #d4af3712}
+#services article,.package{display: flex;flex-direction: column}
+#services article{padding: 0}
+.card,.collection,.mosaic button,#photos button{position: relative;width: 100%;display: block;overflow: hidden;text-align: left;isolation: isolate}
+.card{aspect-ratio: 1/1.04;flex: none}
+.card img,.collection img,.mosaic img,#photos img{position: absolute;inset: 0;height: 100%;object-position: 50% 30%;transition: transform 0.65s;z-index: 0}
+.card span,.collection > span,.mosaic span{display: block;position: absolute;inset: auto 0 0;padding: 22% 6% 6%;background: linear-gradient(transparent,#000e);font-size: clamp(26px,2.2vw,34px);color: #fff}
+.card strong,.package strong{position: absolute;top: 16px;left: 16px;padding: 6px 14px;border-radius: 24px;background: var(--amber);color: #000;font-size: 12px}
+.info{padding: 22px;display: flex;flex-direction: column;flex: 1;gap: 16px}
+.info p{margin: 0;font-size: 15px}
+.tags span{font-size: 12px;border-radius: 28px;padding: 4px 10px;background: #fbbf2412;border: 1px solid var(--edge)}
+.split{margin-top: auto;justify-content: space-between;border-top: 1px solid #ffffff22;padding-top: 12px}
+.split small{color: #eee}
+.split button{min-height: 44px}
+@media (hover: hover){.grid article:hover,.collection:hover,.artist:hover{transform: translateY(-6px)}
+.card:hover img,.collection:hover img,.mosaic button:hover img,#photos button:hover img{transform: scale(1.05)}
 }
-</script>
-</head>
-<body class="bg-zinc-950 text-white overflow-x-hidden">
-    <!-- Scroll Progress Bar -->
-<div id="scroll-progress"></div>
-    
-
-    <!-- NAVBAR -->
-    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-zinc-950/90 backdrop-blur-md">
-        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
-            <div class="flex items-center gap-3">
-                <div class="w-12 h-12 flex items-center justify-center">
-                    <img src="assets/logo.webp" alt="House Of Heena Logo" class="w-full h-full object-contain">
-                </div>
-                <div>
-                    <div class="flex items-center gap-4">
-
-    <span class="brand-h">H</span>
-
-    <div class="flex flex-col">
-
-        <span class="heading-font text-2xl font-bold tracking-[0.25em]">
-
-            HOUSE OF
-            <span class="gold-gradient">HEENA</span>
-
-        </span>
-
-        <span class="brand-tagline">
-
-            Luxury Beauty Studio & Academy
-
-        </span>
-
-    </div>
-
-</div>
-                </div>
-            </div>
-
-            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
-                <a href="#services" onclick="navigateToSection('services')" class="nav-link">Services</a>
-                <a href="#gallery" onclick="navigateToSection('gallery')" class="nav-link">Gallery</a>
-                <a href="#team" onclick="navigateToSection('team')" class="nav-link">Artists</a>
-                <a href="#pricing" onclick="navigateToSection('pricing')" class="nav-link">Pricing</a>
-                <a href="#location" onclick="navigateToSection('location')" class="nav-link">Visit Us</a>
-            </div>
-
-            <div class="flex items-center gap-4">
-                <button onclick="toggleDarkMode()" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-white/10 transition">
-                    <i class="fa-solid fa-moon"></i>
-                </button>
-                <button onclick="showBookingModal()"
-        class="book-btn hidden md:flex px-6 py-3 bg-white text-black rounded-full font-semibold items-center gap-2 hover:bg-amber-400 transition"
-    <i class="fa-solid fa-calendar"></i>
-    <span>Book Now</span>
-</button>
-                <button id="menu-toggle"
-        onclick="toggleMobileMenu()"
-        class="md:hidden w-10 h-10 flex items-center justify-center"
-        aria-label="Toggle navigation">
-
-    <i id="menu-icon" class="fa-solid fa-bars text-xl transition-all duration-300"></i>
-
-</button>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden glass border-t border-white/10 py-6">
-            <div class="flex flex-col px-6 gap-6 text-lg">
-                <a href="#services" onclick="navigateToSection('services');toggleMobileMenu()" class="nav-link">Services</a>
-                <a href="#gallery" onclick="navigateToSection('gallery');toggleMobileMenu()" class="nav-link">Gallery</a>
-                <a href="#team" onclick="navigateToSection('team');toggleMobileMenu()" class="nav-link">Artists</a>
-                <a href="#pricing" onclick="navigateToSection('pricing');toggleMobileMenu()" class="nav-link">Pricing</a>
-                <a href="#location" onclick="navigateToSection('location');toggleMobileMenu()" class="nav-link">Visit Us</a>
-                
-                <button onclick="showBookingModal();toggleMobileMenu()" class="mt-4 w-full py-4 bg-amber-400 text-black rounded-2xl font-semibold">
-                    Book Appointment
-                </button>
-            </div>
-        </div>
-    </nav>
-    <!-- =====================================================
-     MOBILE QUICK ACTION BAR
-===================================================== -->
-
-<div
-    class="md:hidden fixed bottom-4 left-4 right-4 z-[90]
-           bg-zinc-950/95 backdrop-blur-xl
-           border border-amber-400/20
-           rounded-2xl
-           shadow-2xl
-           p-2">
-
-    <div class="grid grid-cols-3 gap-2">
-
-        <!-- CALL -->
-        <a
-            href="tel:+916299534330"
-            class="flex flex-col items-center justify-center
-                   gap-1 py-2.5 rounded-xl
-                   text-white/80
-                   hover:bg-white/10
-                   transition">
-
-            <i class="fa-solid fa-phone text-amber-400"></i>
-
-            <span class="text-[11px] font-medium">
-                Call
-            </span>
-
-        </a>
-
-
-        <!-- WHATSAPP -->
-        <a
-            href="https://wa.me/916299534330?text=Hello%20House%20of%20Heena,%20I%20would%20like%20to%20know%20more%20about%20your%20services."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="flex flex-col items-center justify-center
-                   gap-1 py-2.5 rounded-xl
-                   text-white/80
-                   hover:bg-white/10
-                   transition">
-
-            <i class="fa-brands fa-whatsapp text-green-400"></i>
-
-            <span class="text-[11px] font-medium">
-                WhatsApp
-            </span>
-
-        </a>
-
-
-        <!-- BOOK -->
-        <button
-            onclick="showBookingModal()"
-            class="flex flex-col items-center justify-center
-                   gap-1 py-2.5 rounded-xl
-                   bg-amber-400
-                   text-black
-                   font-semibold
-                   hover:bg-amber-300
-                   transition">
-
-            <i class="fa-solid fa-calendar-check"></i>
-
-            <span class="text-[11px]">
-                Book
-            </span>
-
-        </button>
-
-    </div>
-
-</div>
-
-    <!-- HERO -->
-    <section id="hero" class="relative min-h-screen overflow-hidden flex items-center">
-        <video
-    id="hero-video"
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="auto"
-    class="hero-video absolute inset-0 w-full h-full object-cover">
-
-    <source src="assets/hero.mp4" type="video/mp4">
-
-</video>
-        <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/65 to-black/40"></div>
-        <div class="absolute inset-0 bg-gradient-to-b from-amber-500/10 to-black/30"></div>
-
-        <div class="relative z-20 w-full max-w-7xl mx-auto
-px-6
-lg:px-16
-xl:px-24
-
-pt-28
-sm:pt-32
-lg:pt-32
-
-pb-14">
-            <div class="max-w-[650px]">
-                <div id="hero-badge"  class="inline-flex items-center gap-3 px-6 py-3 rounded-full glass border border-amber-400/30 mb-8">
-                    <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-                    <span class="uppercase tracking-[3px] text-sm text-amber-300 font-medium">
-    LUXURY BEAUTY STUDIO • PATNA
-</span>
-                </div>
-
-               <div class="hero-title-wrapper hero-animate">
-                <div class="hero-glow"></div>
-                <h1 id="hero-title"
-class="hero-animate heading-font text-3xl md:text-4xl lg:text-5xl font-bold leading-[0.9] mb-6">
-
-    <span class="hero-house">
-        HOUSE OF
-    </span>
-
-    <span class="gold-gradient block">
-        HEENA
-    </span>
-
-    <span class="block text-white/90 text-xl md:text-2xl lg:text-3xl mt-4 font-medium leading-tight">
-        Luxury Beauty Studio & Makeup Artist in Patna
-    </span>
-
-</h1>
-
-                <p id="hero-description"
-class="hero-animate text-gray-300 text-lg leading-8 max-w-xl mb-12">
-
-    Experience luxury bridal makeup, HD makeup, elegant hairstyling,
-premium outfit rentals and professional makeup training at House of Heena,
-a beauty studio and makeup academy in Patna.
-
-</p>
-
-<div class="hero-services hero-animate">
-
-    <span class="service-pill">
-        <i class="fa-solid fa-wand-magic-sparkles"></i>
-        Bridal Makeup
-    </span>
-
-    <span class="service-pill">
-        <i class="fa-solid fa-scissors"></i>
-        Hair Styling
-    </span>
-
-    <span class="service-pill">
-        <i class="fa-solid fa-shirt"></i>
-        Outfit Rental
-    </span>
-
-    <span class="service-pill">
-        <i class="fa-solid fa-camera"></i>
-        Portfolio Studio
-    </span>
-
-    <span class="service-pill">
-        <i class="fa-solid fa-graduation-cap"></i>
-        Makeup Academy
-    </span>
-
-</div>
-<p class="hero-brand">
-
-Luxury Beauty Studio & Academy
-
-</p>
-                  <div id="hero-buttons"
-class="flex flex-wrap gap-5 mt-4">
-                    <button onclick="showBookingModal()" class="px-9 py-4 rounded-2xl bg-amber-400 hover:bg-amber-300 text-black font-semibold transition flex items-center gap-3">
-                        <i class="fa-solid fa-calendar-check"></i>
-                        Book Consultation
-                    </button>
-                    <a href="#gallery" class="px-9 py-4 rounded-2xl border border-white/30 hover:border-amber-400 hover:bg-white/10 transition">View Portfolio</a>
-                </div>
-
-                <div id="hero-trust"
-     class="flex flex-wrap gap-3 mt-8">
-
-    <div class="glass px-4 py-2 rounded-full border border-amber-400/30">
-        Backstage Makeup Artist – Lakmé Fashion Week 2026
-    </div>
-
-    <div class="glass px-4 py-2 rounded-full border border-amber-400/30">
-        Lakmé Academy Certified
-    </div>
-
-    <div class="glass px-8 py-3 rounded-full border border-amber-400/30">
-        Alumni Meet Award Winner 2026
-    </div>
-
-</div>
-
-                <div id="hero-stats" class="grid grid-cols-3 gap-8 mt-10">
-
-    <div class="text-center">
-        <h3 class="text-4xl font-bold text-amber-400 counter" data-target="50">0+</h3>
-        <p class="text-gray-400 text-sm mt-2">Luxury Makeovers</p>
-    </div>
-
-    <div class="text-center">
-        <h3 class="text-4xl font-bold text-amber-400 counter" data-target="4">0+</h3>
-        <p class="text-gray-400 text-sm mt-2">Years Experience</p>
-    </div>
-
-    <div class="text-center">
-        <h3 class="text-3xl font-bold text-amber-400">
-            Lakmé
-        </h3>
-        <p class="text-gray-400 text-sm mt-2">Certified Artist</p>
-    </div>
-
-</div>
-
-        <!-- Scroll Indicator -->
-        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 z-30 flex flex-col items-center text-white/70">
-            <span class="text-xs tracking-widest uppercase mb-2">Scroll</span>
-            <div class="animate-bounce"><i class="fa-solid fa-chevron-down text-xl"></i></div>
-        </div>
-        <!-- =====================================================
-     FLOATING WHATSAPP BUTTON
-===================================================== -->
-
-<a
-    href="https://wa.me/916299534330?text=Hello%20House%20of%20Heena,%20I%20would%20like%20to%20know%20more%20about%20your%20services."
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Chat with House of Heena on WhatsApp"
-    class="whatsapp-float">
-
-    <span class="whatsapp-float-icon">
-        <i class="fa-brands fa-whatsapp"></i>
-    </span>
-
-    <span class="whatsapp-float-text">
-        Chat with us
-    </span>
-
-</a>
-    </section>
-    
-
-    <!-- SERVICES -->
-    <section id="services" class="py-24 bg-zinc-900">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-lg mx-auto mb-20">
-
-    <span class="inline-flex items-center gap-3 px-6 py-3 rounded-full glass border border-amber-400/30 text-xs tracking-[4px] uppercase text-amber-300">
-
-        <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-
-        OUR EXPERTISE
-
-    </span>
-
-    <h2 class="heading-font text-5xl md:text-6xl mt-8 leading-tight">
-    Bridal Makeup & Beauty Services in Patna
-</h2>
-
-    <p class="mt-6 text-lg text-white/70 leading-8">
-    House of Heena offers luxury bridal makeup, HD makeup, party makeup,
-    professional hairstyling, premium outfit rentals, portfolio studio
-    experiences and makeup academy training in Patna.
-</p>
-
-</div>
-            <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-8" id="services-grid"></div>
-        </div>
-    </section>
-<!-- =====================================================
-     BRIDAL EXPERIENCES
-===================================================== -->
-
-<section id="pricing" class="py-24 bg-zinc-950 relative overflow-hidden">
-
-    <div class="max-w-7xl mx-auto px-6">
-
-        <!-- HEADER -->
-        <div class="text-center max-w-3xl mx-auto mb-16">
-
-            <span class="inline-flex items-center gap-3
-                         px-5 py-2.5
-                         rounded-full
-                         glass
-                         border border-amber-400/30
-                         text-xs
-                         tracking-[4px]
-                         uppercase
-                         text-amber-300">
-
-                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-
-                BRIDAL EXPERIENCES
-
-            </span>
-
-            <h2 class="heading-font text-5xl md:text-6xl mt-7">
-                Choose Your Bridal Experience
-            </h2>
-
-            <p class="mt-5 text-white/60 text-lg leading-8">
-                Thoughtfully designed beauty experiences for your
-                most unforgettable celebrations.
-            </p>
-
-        </div>
-
-
-        <!-- PACKAGE GRID -->
-        <div class="grid lg:grid-cols-3 gap-7">
-
-
-            <!-- PACKAGE 1 -->
-            <article class="bridal-package">
-
-                <div class="bridal-package-top">
-
-                    <p class="bridal-package-label">
-                        ESSENTIAL
-                    </p>
-
-                    <h3 class="heading-font text-3xl mt-3">
-                        Bridal Essentials
-                    </h3>
-
-                    <p class="text-white/60 mt-4 leading-7">
-                        Timeless bridal artistry focused on creating
-                        a refined, elegant wedding-day look.
-                    </p>
-
-                </div>
-
-
-                <div class="bridal-package-price">
-                    <span>On Request</span>
-                </div>
-
-
-                <div class="bridal-package-divider"></div>
-
-
-                <ul class="bridal-package-list">
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Bridal Makeup
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        HD / Airbrush Options
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Personalized Look Consultation
-                    </li>
-
-                </ul>
-
-
-                <button
-                    type="button"
-                    onclick="showBookingModal(); document.getElementById('booking-service').value='Bridal Makeup';"
-                    class="bridal-package-btn">
-
-                    Book Experience
-
-                    <span>→</span>
-
-                </button>
-
-            </article>
-
-
-
-            <!-- PACKAGE 2 -->
-            <article class="bridal-package bridal-package-featured">
-
-                <div class="bridal-package-badge">
-                    MOST POPULAR
-                </div>
-
-
-                <div class="bridal-package-top">
-
-                    <p class="bridal-package-label">
-                        SIGNATURE
-                    </p>
-
-                    <h3 class="heading-font text-3xl mt-3">
-                        Bridal Duo
-                    </h3>
-
-                    <p class="text-white/60 mt-4 leading-7">
-                        A complete beauty pairing combining bridal
-                        makeup with professional hairstyling.
-                    </p>
-
-                </div>
-
-
-                <div class="bridal-package-price">
-                    <span>On Request</span>
-                </div>
-
-
-                <div class="bridal-package-divider"></div>
-
-
-                <ul class="bridal-package-list">
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Bridal Makeup
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Professional Hair Styling
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Coordinated Bridal Look
-                    </li>
-
-                </ul>
-
-
-                <button
-                    type="button"
-                    onclick="showBookingModal(); document.getElementById('booking-service').value='Bridal Makeup + Hair Styling';"
-                    class="bridal-package-btn">
-
-                    Book Experience
-
-                    <span>→</span>
-
-                </button>
-
-            </article>
-
-
-
-            <!-- PACKAGE 3 -->
-            <article class="bridal-package">
-
-                <div class="bridal-package-top">
-
-                    <p class="bridal-package-label">
-                        COMPLETE
-                    </p>
-
-                    <h3 class="heading-font text-3xl mt-3">
-                        Complete Bridal Look
-                    </h3>
-
-                    <p class="text-white/60 mt-4 leading-7">
-                        A coordinated bridal experience bringing
-                        makeup, hairstyling and outfit rental together.
-                    </p>
-
-                </div>
-
-
-                <div class="bridal-package-price">
-                    <span>On Request</span>
-                </div>
-
-
-                <div class="bridal-package-divider"></div>
-
-
-                <ul class="bridal-package-list">
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Bridal Makeup
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Hair Styling
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-check"></i>
-                        Outfit Rental
-                    </li>
-
-                </ul>
-
-
-                <button
-                    type="button"
-                    onclick="showBookingModal(); document.getElementById('booking-service').value='Complete Bridal Look';"
-                    class="bridal-package-btn">
-
-                    Enquire Now
-
-                    <span>→</span>
-
-                </button>
-
-            </article>
-
-
-        </div>
-
-
-        <!-- NOTE -->
-        <p class="text-center text-white/35 text-sm mt-10">
-            Bridal packages are customized according to your event,
-            look and requirements. Contact us for availability and pricing.
-        </p>
-
-    </div>
-
-</section>  
-<!-- =====================================================
-     WHY CHOOSE HOUSE OF HEENA
-===================================================== -->
-
-<section id="why-choose" class="why-choose-section py-24 bg-[#090909] relative overflow-hidden">
-
-    <div class="why-glow why-glow-left"></div>
-    <div class="why-glow why-glow-right"></div>
-
-    <div class="relative max-w-7xl mx-auto px-6">
-
-        <!-- HEADER -->
-
-        <div class="text-center max-w-3xl mx-auto mb-16">
-
-            <span class="inline-flex items-center gap-3
-                         px-5 py-2.5 rounded-full
-                         glass border border-amber-400/30
-                         text-xs tracking-[4px]
-                         uppercase text-amber-300">
-
-                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-
-                WHY HOUSE OF HEENA
-
-            </span>
-
-            <h2 class="heading-font text-5xl md:text-6xl mt-7">
-                Beauty Crafted Around You
-            </h2>
-
-            <p class="mt-5 text-white/60 text-lg leading-8">
-
-                From timeless bridal elegance to modern occasion styling,
-                every experience is designed with artistry, comfort and confidence in mind.
-
-            </p>
-
-        </div>
-
-
-        <!-- FEATURES -->
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-
-            <div class="why-card">
-
-                <div class="why-icon">
-                    <i class="fa-solid fa-crown"></i>
-                </div>
-
-                <h3>Luxury Bridal Expertise</h3>
-
-                <p>
-                    Elegant bridal transformations created with attention
-                    to every detail of your special day.
-                </p>
-
-            </div>
-
-
-            <div class="why-card">
-
-                <div class="why-icon">
-                    <i class="fa-solid fa-heart"></i>
-                </div>
-
-                <h3>Personalized Consultation</h3>
-
-                <p>
-                    Every look is thoughtfully tailored to your personality,
-                    outfit and celebration.
-                </p>
-
-            </div>
-
-
-            <div class="why-card">
-
-                <div class="why-icon">
-                    <i class="fa-solid fa-gem"></i>
-                </div>
-
-                <h3>Premium Studio Experience</h3>
-
-                <p>
-                    Enjoy a comfortable luxury beauty space designed
-                    to make every client feel confident.
-                </p>
-
-            </div>
-
-
-            <div class="why-card">
-
-                <div class="why-icon">
-                    <i class="fa-solid fa-sparkles"></i>
-                </div>
-
-                <h3>Complete Beauty Services</h3>
-
-                <p>
-                    Bridal makeup, hairstyling, outfit rental,
-                    portfolio studio and beauty education under one roof.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- CTA STRIP -->
-
-        <div class="why-bottom mt-16">
-
-            <div>
-
-                <p class="text-amber-300 tracking-[3px] text-xs uppercase mb-2">
-                    Your Beauty Journey Starts Here
-                </p>
-
-                <h3 class="heading-font text-3xl">
-                    Let's create your signature look.
-                </h3>
-
-            </div>
-
-            <button
-                onclick="showBookingModal()"
-                class="why-book-btn">
-
-                <i class="fa-solid fa-calendar-check mr-2"></i>
-
-                Book Consultation
-
-            </button>
-
-        </div>
-
-    </div>
-
-</section>  
-    <!-- GALLERY -->
-<section id="gallery" class="py-24 bg-zinc-950">
-    <div class="max-w-7xl mx-auto px-6">
-
-        <!-- Gallery Header -->
-<div class="text-center mb-16 relative">
-
-    <!-- Luxury Label -->
-    <div class="flex items-center justify-center gap-4 mb-5">
-
-        <span class="w-16 h-px bg-amber-400/50"></span>
-
-        <span class="gallery-subtitle">
-           PORTFOLIO
-        </span>
-
-        <span class="w-16 h-px bg-amber-400/50"></span>
-
-    </div>
-
-    <!-- Heading -->
-    <h2 class="heading-font text-5xl lg:text-6xl font-light tracking-tight">
-        Moments of Beauty
-    </h2>
-
-    <!-- Desktop Instagram -->
-    <a href="https://www.instagram.com/house_of_heena1/"
-       target="_blank"
-       class="hidden lg:flex absolute right-0 top-1/2 -translate-y-1/2 items-center gap-2 text-amber-400 hover:text-amber-300 transition">
-
-        <span class="text-sm">Follow on Instagram</span>
-
-        <i class="fa-brands fa-instagram text-2xl"></i>
-
-    </a>
-
-    <!-- Mobile Instagram -->
-    <a href="https://www.instagram.com/house_of_heena1/"
-       target="_blank"
-       class="lg:hidden inline-flex items-center gap-2 mt-5 text-amber-400 hover:text-amber-300 transition">
-
-        <span class="text-sm">Follow on Instagram</span>
-
-        <i class="fa-brands fa-instagram text-xl"></i>
-
-    </a>
-
-</div>
-
-        <!-- MAIN GALLERY CATEGORY CARDS -->
-<div
-    id="gallery-grid"
-    class="columns-1 md:columns-2 lg:columns-4 gap-5 mt-12">
-</div>
-
-
-<!-- BRIDAL SUB-CATEGORIES -->
-<section id="gallery-subcategories" class="hidden mt-16">
-
-    <div class="text-center mb-10">
-
-        <button
-            type="button"
-            onclick="showMainGalleryCategories()"
-            class="text-amber-400 hover:text-amber-300 text-sm mb-5"
-        >
-            ← Back to Gallery
-        </button>
-
-        <h3
-            id="gallery-subtitle"
-            class="heading-font text-4xl text-white">
-            Bridal Collections
-        </h3>
-
-    </div>
-
-    <div
-        id="gallery-subcategory-grid"
-        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-    </div>
-
-</section>
-
-
-<!-- CATEGORY PHOTOS -->
-<section id="gallery-photos" class="hidden mt-16">
-
-    <div class="text-center mb-10">
-
-        <button
-            type="button"
-            onclick="showMainGalleryCategories()"
-            class="text-amber-400 hover:text-amber-300 text-sm mb-5"
-        >
-            ← Back to Gallery
-        </button>
-
-        <h3
-            id="gallery-photo-title"
-            class="heading-font text-4xl text-white">
-        </h3>
-
-    </div>
-
-    <div
-    id="gallery-photo-grid"
-    class="columns-1 md:columns-2 lg:columns-3 gap-5">
-</div>
-
-</section>
-
-    </div>
-</section>
-
-    <!-- TEAM -->
-    <!-- =========================
-     ARTISTS / TEAM
-========================= -->
-<section id="team" class="py-24 bg-zinc-950 relative overflow-hidden">
-
-    <!-- Soft background glow -->
-    <div class="absolute top-0 left-1/2 -translate-x-1/2
-                w-[600px] h-[300px]
-                bg-amber-400/5
-                blur-[120px]
-                rounded-full pointer-events-none">
-    </div>
-
-    <div class="relative max-w-7xl mx-auto px-6">
-
-        <!-- SECTION HEADER -->
-        <div class="text-center max-w-2xl mx-auto mb-16">
-
-            <span class="inline-flex items-center gap-3
-                         px-5 py-2.5
-                         rounded-full
-                         glass
-                         border border-amber-400/30
-                         text-xs
-                         tracking-[4px]
-                         uppercase
-                         text-amber-300">
-
-                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-
-                THE ARTISTS
-
-            </span>
-
-            <h2 class="heading-font text-5xl md:text-6xl mt-7">
-                Meet the Artists
-            </h2>
-
-            <p class="mt-5 text-white/60 text-lg leading-8">
-                Behind every transformation is an artist who understands
-                that beauty is personal, expressive, and uniquely yours.
-            </p>
-
-        </div>
-
-        <!-- ARTIST GRID -->
-        <div
-    id="team-grid"
-    class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-</div>
-
-    </div>
-
-</section>
-
-<!-- =====================================================
-     CLIENT REVIEWS
-===================================================== -->
-<section id="reviews" class="reviews-section py-24 bg-zinc-950 relative overflow-hidden">
-
-    <!-- Background glow -->
-    <div class="reviews-glow reviews-glow-left"></div>
-    <div class="reviews-glow reviews-glow-right"></div>
-
-    <div class="relative max-w-7xl mx-auto px-6">
-
-        <!-- Header -->
-        <div class="text-center max-w-3xl mx-auto mb-16">
-
-            <span class="inline-flex items-center gap-3
-                         px-5 py-2.5
-                         rounded-full
-                         glass
-                         border border-amber-400/30
-                         text-xs
-                         tracking-[4px]
-                         uppercase
-                         text-amber-300">
-
-                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-
-                CLIENT LOVE
-
-            </span>
-
-            <h2 class="heading-font text-5xl md:text-6xl mt-7">
-                Loved by Our Clients
-            </h2>
-
-            <p class="mt-5 text-white/60 text-lg leading-8">
-                Every transformation is personal. Here's what our clients
-                have to say about their House of Heena experience.
-            </p>
-
-        </div>
-
-        <!-- Rating Highlight -->
-        <div class="review-rating-box max-w-md mx-auto mb-14">
-
-            <div class="review-stars">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-            </div>
-
-            <div class="text-4xl font-semibold mt-3">
-                5.0
-            </div>
-
-            <p class="text-white/50 text-sm mt-2">
-                Client Experience Rating
-            </p>
-
-        </div>
-
-        <!-- Reviews -->
-        <div id="reviews-grid"
-             class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
-        </div>
-
-        <!-- CTA -->
-        <div class="text-center mt-14">
-
-            <p class="text-white/50 mb-5">
-                Ready to create your own beauty story?
-            </p>
-
-            <button
-                onclick="showBookingModal()"
-                class="review-cta">
-                <i class="fa-solid fa-calendar-check mr-2"></i>
-                BOOK YOUR EXPERIENCE
-            </button>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- =====================================================
-     VISIT US
-===================================================== -->
-
-<section id="location" class="py-24 bg-zinc-950 relative overflow-hidden">
-
-    <div class="max-w-7xl mx-auto px-6">
-
-        <!-- HEADER -->
-        <div class="text-center max-w-3xl mx-auto mb-16">
-
-            <span class="inline-flex items-center gap-3
-                         px-5 py-2.5
-                         rounded-full
-                         glass
-                         border border-amber-400/30
-                         text-xs
-                         tracking-[4px]
-                         uppercase
-                         text-amber-300">
-
-                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-
-                VISIT HOUSE OF HEENA
-
-            </span>
-
-            <h2 class="heading-font text-5xl md:text-6xl mt-7">
-                Come Visit Us
-            </h2>
-
-            <p class="mt-5 text-white/60 text-lg leading-8">
-                Step into a space where beauty, confidence and luxury
-                come together under one roof.
-            </p>
-
-        </div>
-
-
-        <!-- LOCATION CONTENT -->
-        <div class="grid lg:grid-cols-2 gap-10 items-stretch">
-
-
-            <!-- ADDRESS CARD -->
-            <div class="glass rounded-[30px] p-8 md:p-10
-                        border border-white/10
-                        hover:border-amber-400/30
-                        transition-all duration-500">
-
-                <div class="flex items-start gap-5">
-
-                    <div class="w-14 h-14 rounded-2xl
-                                bg-amber-400/10
-                                border border-amber-400/30
-                                flex items-center justify-center
-                                shrink-0">
-
-                        <i class="fa-solid fa-location-dot
-                                  text-amber-400 text-xl"></i>
-
-                    </div>
-
-                    <div>
-
-                        <p class="text-amber-400 text-xs
-                                  tracking-[3px] uppercase mb-3">
-                            OUR STUDIO
-                        </p>
-
-                        <h3 class="heading-font text-3xl text-white mb-5">
-                            House of Heena
-                        </h3>
-
-                        <p class="text-white/70 text-lg leading-8">
-                            Chunauti Kuan, Phulwari Sharif<br>
-                            Khagaul Road, NH-139<br>
-                            Muskan Market, 2nd Floor<br>
-                            Near Central Bank<br>
-                            Patna, Bihar – 801505
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <!-- CONTACT -->
-                <div class="mt-10 pt-8 border-t border-white/10">
-
-                    <div class="flex items-center justify-between gap-5 flex-wrap">
-
-                        <div>
-
-                            <p class="text-white/40 text-xs
-                                      tracking-[3px] uppercase mb-2">
-                                CALL US
-                            </p>
-
-                            <p class="text-xl font-semibold text-white">
-                                6299534330
-                            </p>
-
-                        </div>
-
-
-                        <a
-    href="https://wa.me/916299534330?text=Hello%20House%20of%20Heena,%20I%20would%20like%20to%20know%20more%20about%20your%20services."
-    target="_blank"
-    rel="noopener noreferrer"
-    class="inline-flex items-center gap-3
-           px-6 py-3
-           rounded-xl
-           bg-green-500
-           hover:bg-green-400
-           text-white
-           font-semibold
-           transition-all duration-300">
-
-    <i class="fa-brands fa-whatsapp text-xl"></i>
-    WhatsApp Us
-
-</a>
-<!-- =====================================================
-     MOBILE BOOKING BAR
-===================================================== -->
-
-<div class="mobile-booking-bar">
-
-    <a
-        href="https://wa.me/916299534330?text=Hello%20House%20of%20Heena,%20I%20would%20like%20to%20know%20more%20about%20your%20services."
-        target="_blank"
-        rel="noopener noreferrer"
-        class="mobile-booking-whatsapp">
-
-        <i class="fa-brands fa-whatsapp"></i>
-
-        <span>WhatsApp</span>
-
-    </a>
-
-
-    <button
-        type="button"
-        onclick="showBookingModal()"
-        class="mobile-booking-btn">
-
-        <i class="fa-solid fa-calendar-check"></i>
-
-        <span>Book Appointment</span>
-
-    </button>
-
-</div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- MAP / DIRECTIONS CARD -->
-            <div class="glass rounded-[30px]
-                        border border-white/10
-                        overflow-hidden
-                        min-h-[420px]
-                        flex flex-col">
-
-                <div class="p-8">
-
-                    <p class="text-amber-400 text-xs
-                              tracking-[3px] uppercase mb-3">
-                        FIND US
-                    </p>
-
-                    <h3 class="heading-font text-3xl text-white">
-                        Luxury Beauty Studio in Phulwari Sharif, Patna
-                    </h3>
-
-                    <p class="text-white/60 mt-3 leading-7">
-                        Located in Phulwari Sharif, Patna, House of Heena is a luxury beauty
-    studio offering bridal makeup, HD makeup, hairstyling, outfit rental,
-    portfolio studio experiences and professional makeup training.
-                    </p>
-
-                </div>
-
-
-                <!-- REAL MAP -->
-<div class="flex-1 min-h-[320px] relative overflow-hidden bg-zinc-900">
-
-    <iframe
-        src="https://www.google.com/maps?q=Muskan+Market+Chunauti+Kuan+Phulwari+Sharif+Patna+Bihar+801505&output=embed"
-        class="absolute inset-0 w-full h-full border-0"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        title="House of Heena Location">
-    </iframe>
-
-</div>
-
-                <!-- BOOKING -->
-                <div class="p-6 border-t border-white/10">
-
-                    <button
-                        onclick="showBookingModal()"
-                        class="w-full py-4 rounded-xl
-                               bg-white text-black
-                               font-semibold
-                               hover:bg-amber-400
-                               transition-all duration-300">
-
-                        <i class="fa-solid fa-calendar-check mr-2"></i>
-                        Book Your Appointment
-
-                    </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- =====================================================
-     FAQ
-===================================================== -->
-<section id="faq" class="py-24 bg-zinc-950 relative overflow-hidden">
-
-    <div class="max-w-5xl mx-auto px-6">
-
-        <!-- HEADER -->
-        <div class="text-center max-w-3xl mx-auto mb-16">
-
-            <span class="inline-flex items-center gap-3
-                         px-5 py-2.5
-                         rounded-full
-                         glass
-                         border border-amber-400/30
-                         text-xs
-                         tracking-[4px]
-                         uppercase
-                         text-amber-300">
-
-                <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-
-                GOOD TO KNOW
-
-            </span>
-
-            <h2 class="heading-font text-5xl md:text-6xl mt-7">
-                Frequently Asked Questions
-            </h2>
-
-            <p class="mt-5 text-white/60 text-lg leading-8">
-                Everything you need to know before your House of Heena
-                beauty experience.
-            </p>
-
-        </div>
-
-
-        <!-- FAQ LIST -->
-        <div class="space-y-4">
-
-            <details class="faq-item group">
-
-                <summary class="faq-question">
-                    <span>How do I book an appointment?</span>
-
-                    <span class="faq-icon">
-                        <i class="fa-solid fa-plus"></i>
-                    </span>
-                </summary>
-
-                <div class="faq-answer">
-                    You can book directly through the appointment form on
-                    our website. Choose your service, preferred date and
-                    time, then submit your request through WhatsApp for
-                    confirmation.
-                </div>
-
-            </details>
-
-
-            <details class="faq-item group">
-
-                <summary class="faq-question">
-                    <span>What beauty services do you offer?</span>
-
-                    <span class="faq-icon">
-                        <i class="fa-solid fa-plus"></i>
-                    </span>
-                </summary>
-
-                <div class="faq-answer">
-                    House of Heena offers bridal makeup, hair styling,
-                    outfit rental, portfolio studio experiences and
-                    professional makeup academy training.
-                </div>
-
-            </details>
-
-
-            <details class="faq-item group">
-
-                <summary class="faq-question">
-                    <span>How long does bridal makeup take?</span>
-
-                    <span class="faq-icon">
-                        <i class="fa-solid fa-plus"></i>
-                    </span>
-                </summary>
-
-                <div class="faq-answer">
-                    A bridal makeup appointment generally takes around
-                    3–4 hours. The exact duration may vary depending on
-                    the selected look and requirements.
-                </div>
-
-            </details>
-
-
-            <details class="faq-item group">
-
-                <summary class="faq-question">
-                    <span>Can I book hair styling along with makeup?</span>
-
-                    <span class="faq-icon">
-                        <i class="fa-solid fa-plus"></i>
-                    </span>
-                </summary>
-
-                <div class="faq-answer">
-                    Yes. Hair styling can be selected as a separate
-                    service and can be discussed along with your makeup
-                    requirements when booking.
-                </div>
-
-            </details>
-
-
-            <details class="faq-item group">
-
-                <summary class="faq-question">
-                    <span>Do you offer outfit rentals?</span>
-
-                    <span class="faq-icon">
-                        <i class="fa-solid fa-plus"></i>
-                    </span>
-                </summary>
-
-                <div class="faq-answer">
-                    Yes. Premium bridal and occasion outfits are available
-                    through our outfit rental service. Availability can be
-                    discussed when you enquire.
-                </div>
-
-            </details>
-
-
-            <details class="faq-item group">
-
-                <summary class="faq-question">
-                    <span>Where is House of Heena located in Phulwari Sharif, Patna?</span>
-
-                    <span class="faq-icon">
-                        <i class="fa-solid fa-plus"></i>
-                    </span>
-                </summary>
-
-                <div class="faq-answer">
-    House of Heena is a luxury beauty studio located at Chunauti Kuan,
-    Phulwari Sharif, Khagaul Road, NH-139, Muskan Market, 2nd Floor,
-    near Central Bank, Patna, Bihar – 801505.
-</div>
-
-            </details>
-
-
-        </div>
-
-
-        <!-- BOTTOM CTA -->
-        <div class="text-center mt-14">
-
-            <p class="text-white/50 mb-5">
-                Still have a question?
-            </p>
-
-            <button
-                onclick="showBookingModal()"
-                class="review-cta">
-
-                <i class="fa-solid fa-calendar-check mr-2"></i>
-
-                TALK TO US & BOOK
-
-            </button>
-
-        </div>
-
-    </div>
-
-</section>
-<!-- BOOKING CTA -->
-<div class="bg-gradient-to-r from-amber-400 via-yellow-500 to-amber-300 py-16 text-center text-black">
-        <div class="max-w-2xl mx-auto px-6">
-            <h2 class="heading-font text-5xl mb-6">Ready for your glow-up?</h2>
-            <button onclick="showBookingModal()" class="px-16 py-6 text-2xl font-semibold border-2 border-black hover:bg-black hover:text-amber-300 transition-all rounded-3xl">
-                SECURE YOUR APPOINTMENT
-            </button>
-        </div>
-    </div>
-
-   <!-- =====================================================
-     PREMIUM FOOTER
-===================================================== -->
-
-<footer class="premium-footer">
-
-    <div class="max-w-7xl mx-auto px-6">
-
-        <!-- MAIN FOOTER -->
-
-        <div class="footer-main">
-
-            <!-- BRAND -->
-
-            <div class="footer-brand">
-
-                <div class="footer-logo">
-                    <span class="footer-h">H</span>
-
-                    <div>
-                        <div class="footer-brand-name">
-                            HOUSE OF HEENA
-                        </div>
-
-                        <div class="footer-tagline">
-                            LUXURY BEAUTY STUDIO & ACADEMY
-                        </div>
-                    </div>
-                </div>
-
-                <p class="footer-description">
-                    Beauty, confidence and artistry brought together
-                    under one roof. Crafted for brides, celebrations
-                    and every beautiful moment in between.
-                </p>
-
-                <button
-                    onclick="showBookingModal()"
-                    class="footer-book-btn">
-
-                    <i class="fa-solid fa-calendar-check"></i>
-
-                    Book Your Appointment
-
-                </button>
-
-            </div>
-
-
-            <!-- QUICK LINKS -->
-
-            <div class="footer-column">
-
-                <h4>EXPLORE</h4>
-
-                <button onclick="navigateToSection('services')">
-                    Services
-                </button>
-
-                <button onclick="navigateToSection('gallery')">
-                    Gallery
-                </button>
-
-                <button onclick="navigateToSection('team')">
-                    Artists
-                </button>
-
-                <button onclick="navigateToSection('pricing')">
-                    Pricing
-                </button>
-
-                <button onclick="navigateToSection('reviews')">
-                    Reviews
-                </button>
-
-                <button onclick="navigateToSection('faq')">
-                    FAQ
-                </button>
-
-            </div>
-
-
-            <!-- SERVICES -->
-
-            <div class="footer-column">
-
-                <h4>SERVICES</h4>
-
-                <button onclick="navigateToSection('services')">
-                    Bridal Makeup
-                </button>
-
-                <button onclick="navigateToSection('services')">
-                    Hair Styling
-                </button>
-
-                <button onclick="navigateToSection('services')">
-                    Outfit Rental
-                </button>
-
-                <button onclick="navigateToSection('services')">
-                    Portfolio Studio
-                </button>
-
-                <button onclick="navigateToSection('services')">
-                    Makeup Academy
-                </button>
-
-            </div>
-
-
-            <!-- CONTACT -->
-
-<div class="footer-column footer-contact">
-
-    <h4>VISIT US</h4>
-
-    <a
-        href="https://www.google.com/maps/search/?api=1&query=House%20of%20Heena%2C%20Chanauti%20Kuan%2C%20Phulwari%20Sharif%2C%20Khagaul%20Road%2C%20NH-139%2C%20Muskan%20Market%2C%20Patna%2C%20Bihar%20801505"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="footer-address-link"
-        aria-label="Open House of Heena location in Google Maps"
-    >
-        <p>
-            Chanauti Kuan,<br>
-            Phulwari Sharif,<br>
-            Khagaul Road, NH-139,<br>
-            Muskan Market, 2nd Floor,<br>
-            Near Central Bank,<br>
-            Patna, Bihar – 801505
-        </p>
-    </a>
-
-    <!-- GET DIRECTIONS -->
-
-    <a
-        href="https://www.google.com/maps/search/?api=1&query=House%20of%20Heena%2C%20Chanauti%20Kuan%2C%20Phulwari%20Sharif%2C%20Khagaul%20Road%2C%20NH-139%2C%20Muskan%20Market%2C%20Patna%2C%20Bihar%20801505"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="footer-directions"
-    >
-        <i class="fa-solid fa-location-arrow"></i>
-        Get Directions
-    </a>
-
-    <!-- PHONE -->
-
-    <a href="tel:+916299534330">
-        <i class="fa-solid fa-phone"></i>
-        +91 62995 34330
-    </a>
-
-    <!-- OPENING HOURS -->
-
-    <div class="footer-hours">
-        <span>OPEN DAILY</span>
-
-        <strong>
-            10:00 AM – 8:00 PM
-        </strong>
-    </div>
-
-</div>
-        <!-- GOLD DIVIDER -->
-
-        <div class="footer-divider"></div>
-
-
-        <!-- BOTTOM -->
-
-        <div class="footer-bottom">
-
-            <p>
-                © 2026 House Of Heena.
-                All Rights Reserved.
-            </p>
-
-            <div class="footer-bottom-links">
-
-                <button onclick="navigateToSection('faq')">
-                    FAQ
-                </button>
-
-                <button onclick="navigateToSection('team')">
-                    Our Artists
-                </button>
-
-                <button onclick="navigateToSection('pricing')">
-                    Pricing
-                </button>
-
-            </div>
-
-            <p>
-                Patna, Bihar
-            </p>
-
-        </div>
-
-    </div>
-
-</footer>
-
-    <!-- BOOKING MODAL -->
-    <div id="booking-modal"
-class="hidden fixed inset-0 bg-black/80 backdrop-blur-xl z-[100] flex items-center justify-center p-4">
-        <div class="glass
-            w-[94%]
-            max-w-4xl
-            max-h-[85vh]
-            overflow-y-auto
-            rounded-[32px]
-            border border-white/10
-            shadow-[0_30px_80px_rgba(0,0,0,.45)]
-            p-6 md:p-10">
-            <div class="flex justify-between items-center mb-8">
-                <h3 class="heading-font text-3xl">Book Your Appointment</h3>
-                <button onclick="hideBookingModal()" class="text-3xl leading-none hover:text-amber-400">&times;</button>
-            </div>
-            <form id="booking-form" onsubmit="handleBooking(event)" class="space-y-5">
-
-    <div>
-        <label class="block text-sm text-white/70 mb-2">
-            Full Name
-        </label>
-
-        <input
-            id="booking-name"
-            type="text"
-            required
-            placeholder="Enter your full name"
-            class="w-full rounded-2xl bg-white/5 border border-white/10 px-5 py-4 focus:border-amber-400 focus:outline-none transition">
-    </div>
-
-    <div>
-        <label class="block text-sm text-white/70 mb-2">
-            Phone Number
-        </label>
-
-        <input
-    id="booking-phone"
-    type="tel"
-    required
-    inputmode="numeric"
-    autocomplete="tel"
-    maxlength="10"
-    pattern="[6-9][0-9]{9}"
-    placeholder="Enter your 10-digit mobile number"
-    class="w-full rounded-2xl bg-white/5 border border-white/10 px-5 py-4 focus:border-amber-400 focus:outline-none transition">
-    </div>
-
-    <div>
-        <label class="block text-sm text-white/70 mb-2">
-            Select Service
-        </label>
-
-        <select
-            id="booking-service"
-            required
-            class="w-full rounded-2xl bg-zinc-900 border border-white/10 px-5 py-4 focus:border-amber-400 focus:outline-none">
-
-            <option value="">Choose a Service</option>
-            <option>Bridal Makeup</option>
-            <option>Party Makeup</option>
-            <option>Hair Styling</option>
-            <option>Outfit Rental</option>
-            <option>Portfolio Studio</option>
-            <option>Makeup Academy</option>
-            <option>Bridal Makeup + Hair Styling</option>
-<option>Complete Bridal Look</option>
-
-        </select>
-    </div>
-<!-- PREFERRED ARTIST -->
-<div>
-    <label class="block text-sm text-white/70 mb-2">
-        Preferred Artist
-    </label>
-
-    <select
-        id="booking-artist"
-        required
-        class="w-full rounded-2xl bg-zinc-900 border border-white/10 px-5 py-4 focus:border-amber-400 focus:outline-none">
-
-        <option value="">Choose an Artist</option>
-
-        <option value="Heena Khan">
-            Heena Khan — Founder & Bridal Makeup Artist
-        </option>
-
-        <option value="Any Available">
-            Any Available Artist
-        </option>
-
-    </select>
-</div>
-    <div class="grid md:grid-cols-2 gap-4">
-
-        <div>
-            <label class="block text-sm text-white/70 mb-2">
-                Preferred Date
-            </label>
-
-            <input
-                id="booking-date"
-                type="date"
-                required
-                class="w-full rounded-2xl bg-white/5 border border-white/10 px-5 py-4 focus:border-amber-400 focus:outline-none">
-        </div>
-
-        <div>
-            <label class="block text-sm text-white/70 mb-2">
-                Preferred Time
-            </label>
-
-            <select
-    id="booking-time"
-    required
-    class="w-full rounded-2xl bg-white/5 border border-white/10 px-5 py-4 focus:border-amber-400 focus:outline-none transition">
-
-    <option value="">Select a time</option>
-
-    <option value="10:00">10:00 AM</option>
-    <option value="10:30">10:30 AM</option>
-
-    <option value="11:00">11:00 AM</option>
-    <option value="11:30">11:30 AM</option>
-
-    <option value="12:00">12:00 PM</option>
-    <option value="12:30">12:30 PM</option>
-
-    <option value="13:00">1:00 PM</option>
-    <option value="13:30">1:30 PM</option>
-
-    <option value="14:00">2:00 PM</option>
-    <option value="14:30">2:30 PM</option>
-
-    <option value="15:00">3:00 PM</option>
-    <option value="15:30">3:30 PM</option>
-
-    <option value="16:00">4:00 PM</option>
-    <option value="16:30">4:30 PM</option>
-
-    <option value="17:00">5:00 PM</option>
-    <option value="17:30">5:30 PM</option>
-
-    <option value="18:00">6:00 PM</option>
-    <option value="18:30">6:30 PM</option>
-
-    <option value="19:00">7:00 PM</option>
-    <option value="19:30">7:30 PM</option>
-
-    <option value="20:00">8:00 PM</option>
-
-</select>
-        </div>
-
-    </div>
-
-    <div>
-        <label class="block text-sm text-white/70 mb-2">
-            Additional Notes
-        </label>
-
-        <textarea
-            id="booking-message"
-            rows="4"
-            placeholder="Share any preferences or requirements"
-            class="w-full rounded-2xl bg-white/5 border border-white/10 px-5 py-4 resize-none focus:border-amber-400 focus:outline-none"></textarea>
-    </div>
-
-    <p class="text-sm text-white/50 leading-6">
-        Your appointment request will open in WhatsApp for confirmation.
-    </p>
-
-        <button
-        type="submit"
-        class="w-full py-5 rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-500 text-black font-semibold text-lg hover:scale-[1.02] transition">
-        Book Appointment
-    </button>
-
-</form>
-
-
-<!-- =====================================================
-     BOOKING SUCCESS STATE
-===================================================== -->
-
-<div
-    id="booking-success"
-    class="hidden text-center py-10 md:py-14">
-
-    <!-- Success Icon -->
-
-    <div
-        class="mx-auto mb-6
-               w-20 h-20
-               rounded-full
-               bg-amber-400/10
-               border border-amber-400/30
-               flex items-center justify-center">
-
-        <i
-            class="fa-solid fa-check text-3xl text-amber-400">
-        </i>
-
-    </div>
-
-
-    <!-- Heading -->
-
-    <h3
-        class="heading-font text-4xl md:text-5xl mb-4">
-
-        Request Ready ✨
-
-    </h3>
-
-
-    <!-- Message -->
-
-    <p
-        class="max-w-xl mx-auto
-               text-white/60
-               text-base md:text-lg
-               leading-7">
-
-        Your appointment details have been prepared
-        for WhatsApp.
-
-        <br>
-
-        Please send the message to House of Heena
-        to complete your request.
-
-    </p>
-
-
-    <!-- WhatsApp Button -->
-
-    <a
-        id="booking-success-whatsapp"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center justify-center
-               gap-3
-               mt-8
-               px-8 py-4
-               rounded-2xl
-               bg-[#25D366]
-               text-white
-               font-semibold
-               hover:scale-[1.03]
-               transition">
-
-        <i class="fa-brands fa-whatsapp text-xl"></i>
-
-        OPEN WHATSAPP
-
-    </a>
-
-
-    <!-- Confirmation note -->
-
-    <p
-        class="mt-6
-               text-sm
-               text-white/40">
-
-        House of Heena will confirm your appointment
-        on WhatsApp.
-
-    </p>
-
-
-    <!-- Close -->
-
-    <button
-        type="button"
-        onclick="hideBookingModal()"
-        class="mt-5
-               block
-               mx-auto
-               text-sm
-               text-white/50
-               hover:text-amber-400
-               transition">
-
-        Close
-
-    </button>
-
-</div>
-        </div>
-    </div>
-    <!-- ================= SERVICE MODAL ================= -->
-
-<div id="service-modal"
-     class="fixed inset-0 bg-black/90 backdrop-blur-xl hidden items-center justify-center z-[9999] p-6">
-
-    <div id="service-modal-content"
-         class="relative w-[95vw] max-w-6xl max-h-[88vh] overflow-y-auto bg-zinc-950 border border-white/10 rounded-[32px] shadow-[0_30px_100px_rgba(0,0,0,.7)]">
-
-        <!-- Close -->
-        <button id="close-service-modal"
-                class="absolute top-6 right-6 z-50 w-12 h-12 rounded-full bg-black/50 backdrop-blur border border-white/20 text-white hover:bg-amber-400 hover:text-black transition">
-
-            <i class="fa-solid fa-xmark"></i>
-
-        </button>
-
-        <div class="grid lg:grid-cols-[42%_58%]">
-
-            <!-- ================= LEFT COLUMN ================= -->
-
-            <div class="bg-black border-r border-white/10 flex flex-col">
-
-                <div class="relative flex items-center justify-center flex-1">
-
-                    <img
-                        id="service-modal-image"
-                        src=""
-                        class="w-full h-[80vh] max-h-[700px] object-contain bg-black transition-all duration-500">
-
-                    <!-- Previous -->
-
-                    <button
-                        id="service-prev"
-                        onclick="prevServiceImage()"
-                        class="absolute left-5 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-black/60 backdrop-blur border border-white/20 text-white hover:bg-amber-400 hover:text-black transition">
-
-                        <i class="fa-solid fa-chevron-left"></i>
-
-                    </button>
-
-                    <!-- Next -->
-
-                    <button
-                        id="service-next"
-                        onclick="nextServiceImage()"
-                        class="absolute right-5 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-black/60 backdrop-blur border border-white/20 text-white hover:bg-amber-400 hover:text-black transition">
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                    </button>
-
-                    <!-- Counter -->
-
-                    <div
-                        id="service-image-counter"
-                        class="absolute bottom-5 right-5 px-5 py-2 rounded-full bg-black/60 backdrop-blur text-sm">
-
-                        1 / 1
-
-                    </div>
-
-                </div>
-
-                <!-- Thumbnails -->
-
-                <div id="service-thumbnails"
-     class="flex gap-4 overflow-x-auto px-6 py-6 bg-zinc-900 border-t border-white/10">
-
-                </div>
-
-            </div>
-
-            <!-- ================= RIGHT COLUMN ================= -->
-
-<div class="p-12 pt-20 flex flex-col justify-center">
-
-    <p class="text-amber-400 uppercase tracking-[4px] text-xs font-medium mb-3">
-        Signature Service
-    </p>
-
-    <h2 id="service-modal-title"
-        class="heading-font text-5xl leading-tight mb-6">
-    </h2>
-
-    <p id="service-modal-description"
-       class="text-white/70 leading-8 text-lg mb-10">
-    </p>
-
-    <div class="grid grid-cols-2 gap-5 mb-10">
-
-        <div class="glass rounded-2xl p-5 border border-white/10">
-
-            <p class="text-white/50 text-xs uppercase tracking-wider mb-2">
-                Duration
-            </p>
-
-            <h4 id="service-duration"
-                class="text-xl font-semibold">
-            </h4>
-
-        </div>
-
-        <div class="glass rounded-2xl p-5 border border-white/10">
-
-            <p class="text-white/50 text-xs uppercase tracking-wider mb-2">
-                Starting From
-            </p>
-
-            <h4 id="service-price"
-                class="text-xl font-semibold">
-            </h4>
-
-        </div>
-
-    </div>
-
-    <button
-        id="book-service-btn"
-        class="mt-auto w-full py-5 rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-500 text-black font-semibold text-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_45px_rgba(251,191,36,.35)]">
-
-        Book Appointment
-
-    </button>
-
-</div>
-
-<!-- END RIGHT COLUMN -->
-
-</div> <!-- End Grid -->
-
-</div> <!-- End service-modal-content -->
-
-</div> <!-- End service-modal -->
-
-<!-- =========================
-     LUXURY GALLERY LIGHTBOX
-========================== -->
-
-<div id="gallery-lightbox"
-     class="fixed inset-0 bg-black/95 backdrop-blur-md z-[9999] hidden items-center justify-center">
-
-    <!-- Close Button -->
-    <button id="lightbox-close"
-        class="absolute top-6 right-6 w-12 h-12 rounded-full bg-white/10 hover:bg-amber-400 hover:text-black transition text-white text-xl">
-
-        <i class="fa-solid fa-xmark"></i>
-
-    </button>
-
-    <!-- Previous -->
-    <button id="lightbox-prev"
-    class="absolute left-3 md:left-10 z-50 w-11 h-11 md:w-14 md:h-14 rounded-full bg-black/60 border border-white/20 text-white text-xl md:text-2xl flex items-center justify-center hover:bg-amber-400 hover:text-black transition">
-    <i class="fa-solid fa-chevron-left"></i>
-</button>
-
-    <!-- Next -->
-    <button id="lightbox-next"
-    class="absolute right-3 md:right-10 z-50 w-11 h-11 md:w-14 md:h-14 rounded-full bg-black/60 border border-white/20 text-white text-xl md:text-2xl flex items-center justify-center hover:bg-amber-400 hover:text-black transition">
-    <i class="fa-solid fa-chevron-right"></i>
-</button>
-    <!-- Image -->
-
-    <div class="max-w-5xl w-full px-6">
-
-        <img
-            id="lightbox-image"
-            src=""
-            class="rounded-3xl w-full max-h-[75vh] object-contain shadow-2xl">
-
-        <div class="text-center mt-6">
-
-            <p id="lightbox-category"
-                class="uppercase tracking-[4px] text-amber-400 text-sm mb-2">
-            </p>
-
-            <h3 id="lightbox-title"
-                class="heading-font text-4xl">
-            </h3>
-
-            <p id="lightbox-counter"
-                class="mt-3 text-white/60">
-            </p>
-
-        </div>
-
-    </div>
-
-</div>
-<!-- =========================
-     ARTIST PROFILE MODAL
-========================= -->
-
-<div
-    id="artist-profile-modal"
-    class="fixed inset-0 bg-black/90 backdrop-blur-xl z-[10000] hidden items-center justify-center p-4"
->
-
-    <div
-        id="artist-profile-content"
-        class="
-            relative
-            w-full
-            max-w-4xl
-            max-h-[90vh]
-            overflow-y-auto
-            rounded-[32px]
-            bg-zinc-950
-            border
-            border-white/10
-            shadow-2xl
-        "
-    >
-
-        <!-- CLOSE -->
-        <button
-            id="artist-profile-close"
-            type="button"
-            class="
-                absolute
-                top-5
-                right-5
-                z-20
-                w-11
-                h-11
-                rounded-full
-                bg-black/60
-                backdrop-blur-md
-                border
-                border-white/10
-                text-white
-                text-xl
-                hover:bg-amber-400
-                hover:text-black
-                transition
-            "
-            aria-label="Close artist profile"
-        >
-            &times;
-        </button>
-
-
-        <div class="grid md:grid-cols-2">
-
-            <!-- IMAGE -->
-
-            <div class="relative min-h-[420px] md:min-h-[600px]">
-
-                <img
-                    id="artist-profile-image"
-                    src=""
-                    alt=""
-                    class="
-                        absolute
-                        inset-0
-                        w-full
-                        h-full
-                        object-cover
-                    "
-                >
-
-                <div class="
-                    absolute
-                    inset-0
-                    bg-gradient-to-t
-                    from-black
-                    via-transparent
-                    to-transparent
-                "></div>
-
-            </div>
-
-
-            <!-- CONTENT -->
-
-            <div class="p-8 md:p-12 flex flex-col justify-center">
-
-                <p
-                    id="artist-profile-role"
-                    class="
-                        text-amber-400
-                        text-xs
-                        tracking-[4px]
-                        uppercase
-                        mb-4
-                    "
-                ></p>
-
-                <h2
-                    id="artist-profile-name"
-                    class="
-                        heading-font
-                        text-4xl
-                        md:text-5xl
-                        mb-6
-                    "
-                ></h2>
-
-                <p
-                    id="artist-profile-experience"
-                    class="text-white/60 mb-2"
-                ></p>
-
-                <p
-                    id="artist-profile-background"
-                    class="text-white/60 mb-8"
-                ></p>
-
-
-                <div class="border-t border-white/10 pt-7 mb-8">
-
-                    <p class="
-                        text-xs
-                        uppercase
-                        tracking-[3px]
-                        text-white/40
-                        mb-3
-                    ">
-                        Specialties
-                    </p>
-
-                    <p
-                        id="artist-profile-specialty"
-                        class="
-                            text-white/75
-                            leading-7
-                        "
-                    ></p>
-
-                </div>
-
-
-                <button
-                    type="button"
-                    onclick="hideArtistProfile(); showBookingModal();"
-                    class="
-                        w-full
-                        py-4
-                        rounded-2xl
-                        bg-amber-400
-                        text-black
-                        font-semibold
-                        text-lg
-                        hover:bg-yellow-300
-                        hover:-translate-y-1
-                        transition-all
-                    "
-                >
-                    Book an Appointment
-                </button>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-<script>
-    gsap.registerPlugin(ScrollTrigger);
-</script>
-    <script src="script.js"></script>
-</body>
-</html>
+.package{position: relative;padding-top: 54px}
+.package:nth-child(2),.call{border-color: var(--gold);background: radial-gradient(circle at top,#392a10,#111 78%)}
+.package strong{top: 12px;left: auto;right: 14px}
+.package p{margin: 0 0 14px}
+.package ul{list-style: none;padding: 0;font-size: 15px;line-height: 2}
+.package li:before{content: "✓";color: var(--amber);margin-right: 10px}
+.package button{margin-top: auto}
+#pricing > p a,#location article > a:not(.line){color: var(--amber);text-decoration: underline}
+#why-choose .grid{grid-template-columns: repeat(4,minmax(0,1fr))}
+#why-choose article svg{width: 60px;height: 60px;padding: 14px;border-radius: 18px;border: 1px solid var(--edge);color: var(--amber);background: #d4af3715}
+.call{margin-top: 40px}
+.call .gold,#faq > .gold{margin-top: 18px}
+#browse,#filters,.mosaic,#photos:not(:empty),#reviews .grid{margin: 32px 0}
+#group:focus{outline: 0}
+#back{margin: 0 auto 12px}
+.collection,#photos button,.mosaic button{aspect-ratio: 4/5}
+.collection small,.collection b,.artist b{display: block;font: 500 14px/1.55 Inter,sans-serif;margin-top: 8px}
+.collection small{color: #fff}
+.collection > span{background: linear-gradient(transparent,#000b 40%,#000e)}
+#filters{justify-content: center}
+#filters button{border-radius: 30px;min-height: 44px}
+.mosaic span{font-size: 22px}
+.artist{text-align: left;max-width: 405px;width: 100%}
+.artist img{aspect-ratio: 4/4.8;object-position: center 14%}
+.artist strong{margin: 0;color: #fff}
+#reviews blockquote{margin: 18px 0;font-size: 15px}
+.rating{font-size: 20px}
+.duo{grid-template-columns: repeat(2,minmax(0,1fr))}
+#location .line{margin-top: 15px}
+#map{border-radius: 16px;background: radial-gradient(ellipse,#302613,#090909);margin: 12px 0;height: 300px;display: grid;place-items: center}
+iframe{width: 100%;height: 100%;border: none}
+details{border-radius: 18px;margin: 12px auto;max-width: 950px;text-align: left;padding: 0}
+summary{padding: 20px 24px;cursor: pointer;font-weight: 600;list-style: none;display: flex;gap: 16px;justify-content: space-between}
+summary:after{content: "+";color: var(--amber)}
+details[open] summary:after{content: "−"}
+details p{max-width: none;padding: 0 24px 22px;margin: 0}
+#faq h3{margin-top: 42px}
+.banner{background: linear-gradient(110deg,#fbbf24,#ffe39d,#e1a20e);color: #000;text-align: center;padding: 52px var(--pad)}
+.banner .gold{border: 2px solid #111;background: transparent}
+.banner .gold:hover{background: #000;color: white}
+footer{display: grid;grid-template-columns: 2fr 1fr 1fr 1.35fr;gap: 34px;padding: 64px var(--pad) 100px;font-size: 14px}
+footer > *{min-width: 0}
+footer nav,footer > div{display: flex;flex-direction: column;align-items: start;gap: 10px}
+footer :is(button,a){text-align: left}
+footer nav a{padding: 0}
+footer .brand{font-size: 18px;gap: 8px}
+footer > small{grid-column: 1/-1;color: #ccc;border-top: 1px solid var(--edge);padding-top: 22px}
+footer small a{margin-left: 20px}
+.chat{position: fixed;right: 22px;bottom: 26px;z-index: 6;background: #25d366;color: #041b0b;font-weight: 600;border-radius: 44px;padding: 12px 19px;box-shadow: 0 4px 22px #0006;gap: 9px}
+.chat svg{width: 25px;height: 25px}
+.chat:hover{background: #87f7af;color: #000;transform: translateY(-3px)}
+dialog{color: inherit;background: #111;border: 1px solid var(--edge);padding: 0;width: min(94%,1000px);max-height: 92dvh;overscroll-behavior: contain}
+dialog::backdrop{background: #000d}
+.close{position: absolute;top: 12px;right: 12px;z-index: 1}
+#viewer[open]{display: grid;grid-template-columns: 55% 45%;align-items: center}
+#photo{height: 75dvh;object-fit: contain;background: #050505;touch-action: pan-y pinch-zoom}
+.panel,#booking{padding: clamp(22px,4vw,58px)}
+dialog h2{font-size: clamp(27px,3vw,42px);margin: 12px 0}
+#viewer .controls,#thumbs{margin: 22px 0}
+#thumbs{gap: 6px;flex-wrap: wrap}
+#thumbs img{height: 58px;width: 44px}
+#thumbs [aria-current]{outline: 2px solid var(--gold)}
+#booking{width: min(94%,650px)}
+form{display: grid;grid-template-columns: repeat(2,minmax(0,1fr));gap: 14px;font-size: 14px}
+.wide{grid-column: 1/-1;margin: 0}
+input,textarea,select{display: block;width: 100%;min-width: 0;background: #1c1c1c;color: white;border: 1px solid #746752;padding: 12px;font: 16px Inter,sans-serif;margin-top: 5px;border-radius: 0;min-height: 46px}
+#fallback{color: var(--gold);text-decoration: underline}
+dialog{border-radius: 26px}
+#artist[open]{display: grid;grid-template-columns: 1fr 1fr;align-items: center}
+#artist img{max-height: 76dvh;object-position: 50% 20%}
+.panel .gold{margin-top: 18px}
+#viewer .controls,#thumbs{flex-wrap: wrap}
+.close{font-size: 26px}
+#thumbs img,input,textarea,select{border-radius: 8px}
+#booking label{min-width: 0}
+#booking h2{max-width: 88%}
+#experience{color: var(--amber)}
+@media (min-width: 1051px){
+#collections,.grid:has(.package),#reviews .grid{display: flex;flex-wrap: wrap;justify-content: center}
+#collections button,.package,#reviews article{width: calc((100% - 56px) / 3)}
+}
+@media (max-width: 1140px){header > .gold{margin-left: auto}
+#menu{display: block;order: 3;border: none}
+header nav{display: none;position: absolute;top: 100%;left: 0;width: 100%;max-height: 72dvh;overflow: auto;background: #101010;padding: 18px var(--pad)}
+#menu[aria-expanded="true"] + nav{display: grid;gap: 0}
+#nav button{display: inline-flex}
+footer{grid-template-columns: repeat(2,minmax(0,1fr))}
+}
+@media (max-width: 1050px){.grid,.mosaic,#why-choose .grid{grid-template-columns: repeat(2,minmax(0,1fr));gap: 18px}
+.intro{width: 58%;padding-top: 30px}
+.film{width: 54%}
+.film:after{background: linear-gradient(90deg,#040404,transparent 54%)}
+#hero .controls{right: 6%;bottom: 108px}
+.controls{gap: 8px}
+.intro h2{font-size: 21px}
+.trust{gap: 6px}
+.actions .gold,.actions .line{padding: 0 14px;font-size: 14px}
+}
+@media (max-width: 760px){:root{--bar: 68px;scroll-padding-bottom: 72px}
+header{gap: 6px;padding: 0 3vw}
+.brand{font-size: clamp(13px,3.7vw,20px);letter-spacing: 0.12em;gap: 6px}
+.brand small{letter-spacing: 0.11em;font-size: 0.52em}
+.brand img{width: 32px}
+.monogram{font-size: 34px}
+header > .gold{padding: 0;min-height: 44px;width: 44px;flex: none}
+header > .gold span{display: none}
+#hero{align-items: end;display: block}
+.film{width: 100%;height: clamp(520px,133vw,760px)}
+.film > *,.film .poster{object-position: 50% 23%}
+.film:after{background: linear-gradient( 0deg,#040404 0%,#040404b8 25%,transparent 57% )}
+.intro{width: 100%;padding: clamp(300px,76vw,490px) var(--pad) 60px;text-shadow: 0 2px 8px #000}
+.badge,.tagline{letter-spacing: 2px;font-size: 10px}
+.badge{padding: 6px 14px;background: #0b0907b3}
+h1{font-size: clamp(46px,12vw,74px);margin: 18px 0 12px}
+h1 b{text-shadow: none}
+.intro p{font-size: 15px}
+.pills button{font-size: 12px;padding: 0 12px}
+.stats{font-size: 12px;justify-content: center}
+.actions,.pills{gap: 8px}
+.actions > *{flex: auto}
+#hero .controls{top: 12px;bottom: auto;right: 4%}
+#hero output{display: none}
+.scroll{left: 40%}
+.duo,#viewer[open],#artist[open],footer{grid-template-columns: 100%}
+#photo,#artist img{height: 46dvh}
+#thumbs,#viewer .controls{margin: 14px 0}
+#filters button{padding: 0 14px;font-size: 14px}
+#filters{gap: 6px}
+#location article{padding: 20px}
+footer{padding-bottom: 156px}
+.chat{bottom: calc(78px + env(safe-area-inset-bottom));right: 12px;padding: 12px}
+.chat span{display: none}
+.dock{position: fixed;bottom: 0;display: flex;width: 100%;align-items: center;padding: 8px 4vw calc(8px + env(safe-area-inset-bottom));background: #0b0b0bfa;border-top: 1px solid var(--edge);z-index: 7}
+.dock > *{flex: 1;text-align: center;min-height: 44px;font-size: 14px}
+.dock a{line-height: 44px}
+.dock a:nth-child(2){color: #61eb95}
+.dock button{padding: 0 10px}
+}
+@media (max-width: 620px){.grid,#why-choose .grid,form{grid-template-columns: 100%}
+.mosaic,#photos{grid-template-columns: repeat(2,minmax(0,1fr));gap: 10px}
+.mosaic span{font-size: 17px}
+.mosaic button,#photos button{border-radius: 16px}
+.collection{aspect-ratio: 1/1.1}
+.heading p{font-size: 16px}
+.heading{margin-bottom: 28px}
+footer .brand{font-size: 15px}
+}
+@media (max-width: 370px){header .brand{gap: 4px;font-size: 12px}
+.monogram{font-size: 28px}
+header .brand img{width: 28px}
+}
+@media (prefers-reduced-motion: reduce){:root{scroll-behavior: auto}
+*{animation: none !important;transition: none !important}
+}
+.stats div{min-width: 0;flex: 1}
+.stats{font-variant-numeric: tabular-nums}
+@supports (content-visibility: auto){main > section:not(#hero){content-visibility: auto;contain-intrinsic-height: auto 960px}
+main > #services{contain-intrinsic-height: auto 2450px}
+main > #gallery{contain-intrinsic-height: auto 3120px}
+@media (max-width: 760px){main > #services{contain-intrinsic-height: auto 4500px}
+main > #gallery{contain-intrinsic-height: auto 4050px}
+main > #reviews,main > #why-choose,main > #pricing{contain-intrinsic-height: auto 1800px}
+}
+}
+@media print{main > section:not(#hero){content-visibility: visible}
+}
+main.measured > section:not(#hero){content-visibility: visible}
+
+/* Keep every card image above its own background and under its text. */
+.card img,.collection img,.mosaic img,#photos img{display:block;width:100%;height:100%;z-index:0}
+.card span,.card strong,.collection>span,.mosaic span{z-index:1}
+#services .split{flex-wrap:wrap;gap:4px 10px}
+#services .info p{overflow-wrap:break-word}
+#services .info .tags:empty{display:none}
+@media(min-width:1051px){
+  #services .grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+  #services .grid article{grid-column:span 3}
+  #services .grid article:nth-child(-n+3){grid-column:span 4}
+  #services article:nth-child(n+4) .info{padding:18px}
+  #services article:nth-child(n+4) .card span{font-size:clamp(23px,1.9vw,30px)}
+}
+@media(min-width:621px) and (max-width:1050px){
+  #services article:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+  #services article:last-child .card{aspect-ratio:auto;min-height:245px}
+  #services article:last-child .info{align-self:center}
+}
+@media(min-width:761px) and (max-width:1140px){
+  .chat{bottom:16px;right:16px}
+  #hero .controls{top:20px;bottom:auto;right:var(--pad)}
+}
+@media(max-width:760px){
+  :root{scroll-padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .dock{padding:8px 64px calc(8px + env(safe-area-inset-bottom)) 8px;gap:4px;align-items:center}
+  .dock>a{display:grid;place-items:center;line-height:1.25;padding:6px 2px}
+  .dock .gold{gap:6px;min-height:44px}
+  .chat{z-index:8;bottom:calc(8px + env(safe-area-inset-bottom));right:10px;box-sizing:border-box;justify-content:center;padding:0;width:44px;height:44px}
+  .chat:hover{transform:none}
+  #nav{max-height:calc(100dvh - var(--bar) - 76px - env(safe-area-inset-bottom));overscroll-behavior:contain}
+  footer{padding-bottom:calc(108px + env(safe-area-inset-bottom))}
+  .intro{padding-bottom:66px}
+  .scroll{left:50%;transform:translateX(-50%);bottom:14px;line-height:44px}
+  .stats{align-items:flex-start;gap:10px}
+  .actions{row-gap:12px}
+  .actions>*{white-space:nowrap}
+  #gallery .mosaic span{overflow-wrap:break-word}
+  #hero .controls{gap:8px}
+  .panel{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+  dialog{max-height:calc(100dvh - 28px)}
+  dialog h2{padding-right:18px}
+  .artist{max-width:min(405px,100%)}
+}
+@media(max-width:370px){
+ .dock .gold svg{display:none}
+ .dock>*{font-size:13px}
+ .actions{flex-direction:column;align-items:stretch}
+ #services .info{padding:18px}
+ .pills{gap:8px}
+}
+</style> <title> House of Heena | Bridal Makeup &amp; Luxury Beauty Studio in Patna </title> <meta name="description" content="Explore bridal and party makeup, hairstyling, skincare, outfit rentals, portfolio shoots and makeup training at House of Heena in Phulwari Sharif, Patna." /> <link rel="canonical" href="https://houseofheena.com/" /> <meta name="theme-color" content="#090909" /> <link rel="icon" href="assets/optimized/logo96.webp" /> <link rel="apple-touch-icon" href="assets/optimized/touch.png" /> <meta property="og:type" content="website" /> <meta property="og:url" content="https://houseofheena.com/" /> <meta property="og:title" content="House of Heena | Bridal Makeup &amp; Luxury Beauty Studio in Patna" /> <meta property="og:description" content="Explore bridal and party makeup, hairstyling, skincare, outfit rentals, portfolio shoots and makeup training at House of Heena in Phulwari Sharif, Patna." /> <meta property="og:image" content="https://houseofheena.com/assets/optimized/share.jpg" /> <meta property="og:image:alt" content="Bridal makeup with a red veil and gold jewellery" /> <meta name="twitter:card" content="summary_large_image" />      <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "BeautySalon", "name": "House of Heena", "url": "https://houseofheena.com/", "telephone": "+916299534330", "image": "https://houseofheena.com/assets/optimized/share.jpg", "logo": "https://houseofheena.com/assets/optimized/touch.png", "sameAs": ["https://www.instagram.com/house_of_heena1/"], "address": { "@type": "PostalAddress", "streetAddress": "Muskan Market, 2nd Floor, Chunauti Kuan, Phulwari Sharif, Khagaul Road, NH-139, near Central Bank", "addressLocality": "Patna", "addressRegion": "Bihar", "postalCode": "801505", "addressCountry": "IN" } } </script> <script defer src="script.js"></script> </head> <body> <a class="skip" href="#hero">Skip to content</a> <header> <div id="progress"></div> <a class="brand" href="#hero" ><img width="48" height="48" src="assets/optimized/logo96.webp" alt="" /><span aria-hidden="true" class="monogram">H</span ><span >House of <b>Heena</b ><small>Luxury Beauty Studio &amp; Academy</small></span ></a > <button class="round" id="menu" aria-controls="nav" aria-label="Menu" aria-expanded="false" > ☰ </button> <nav id="nav"> <a href="#services">Services</a><a href="#gallery">Gallery</a ><a href="#team">Founder</a><a href="#pricing">Pricing</a ><a href="#academy">Academy</a><a href="#location">Visit Us</a ><button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Book Appointment </button> </nav> <button class="gold" data-book aria-label="Book Now"> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg ><span>Book Now</span> </button> </header> <main> 
+<section id="hero" tabindex="-1" aria-label="Studio highlights"> <div class="film"> <picture><source type="image/avif" media="(max-width:560px)" srcset="assets/optimized/poster-small.avif" /> <source type="image/avif" srcset="assets/optimized/poster.avif"><img class="poster" src="assets/optimized/poster.webp" fetchpriority="high" width="810" height="1440" alt="" /></picture> <video muted playsinline loop preload="none" aria-label="Bridal makeup film" ></video ><img class="portrait" hidden alt="" /> </div> <div class="intro"> <span class="badge">Luxury Beauty Studio • Patna</span> <h1>House of <b>Heena</b></h1> <h2>Luxury Beauty Studio &amp; Makeup Artist in Patna</h2> <p> Experience luxury bridal transformations, elegant hairstyling, premium outfit rentals, professional portfolio studios, and expert beauty education — all crafted under one roof. </p> <div class="pills"> <button data-service="0"> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M3 20 16 7l2 2L5 22zM6 3v6M3 6h6M19 13v6M16 16h6" /></svg >Bridal Makeup</button ><button data-service="1"> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M9 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0M9 17a3 3 0 1 1-6 0 3 3 0 0 1 6 0M8 9l13 11M8 15 21 4" /></svg >Hair Styling</button ><button data-service="2"> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M8 3q4 6 8 0l6 3-2 6-3-1v10H7V11l-3 1-2-6z" /></svg >Outfit Rental</button ><button data-service="3"> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M2 7h5l2-3h6l2 3h5v13H2zM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0" /></svg >Portfolio Studio</button ><button data-service="4"> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M2 9 12 4l10 5-10 5zM6 12v5q6 5 12 0v-5M22 9v9" /></svg >Makeup Academy </button> </div> <div class="tagline">Luxury Beauty Studio &amp; Academy</div> <div class="actions"> <button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Book Consultation</button ><a class="line" href="#gallery">View Portfolio →</a> </div> <div class="trust"> <span>Backstage Makeup Artist – Lakmé Fashion Week 2026</span ><span>Lakmé Academy Certified</span ><span>Alumni Meet Award Winner 2026</span> </div> <div class="stats"> <div><strong data-count="50">50+</strong>Luxury Makeovers</div> <div><strong data-count="4">4+</strong>Years of Experience</div> <div><strong>Lakmé</strong>Certified Artist</div> </div> </div> <a href="#services" class="scroll">Scroll ↓</a> <div class="controls"> <button class="round prev" aria-label="Previous image">←</button ><output>01 / 03</output><button class="round next" aria-label="Next image">→</button ><button id="play" class="round" aria-label="Play film">▶</button> </div> </section> 
+<section id="services"> <div class="heading"> <span class="badge">Our Expertise</span> <h2>Luxury Beauty Experiences</h2> <p> From timeless bridal artistry to professional beauty education, House of Heena brings together premium makeup, hairstyling, outfit rentals, portfolio studio experiences and academy training — all under one roof. </p> </div> <div class="grid"> 
+<article data-images="bridal bride1 bride2" data-description="Luxury bridal makeup for weddings, receptions and engagement ceremonies." data-name="Bridal Makeup" data-duration="3–4 Hours" > <button class="card"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/bridal480.webp" srcset=" assets/optimized/bridal480.webp 480w, assets/optimized/mid/bridal.webp 720w, assets/optimized/bridal900.webp 900w " sizes="(max-width:620px) 90vw, (max-width:1050px) 44vw, 30vw" alt="" /><strong>Signature</strong><span>Bridal Makeup</span> </button> <div class="info"> <p> Timeless bridal artistry for weddings, receptions, and unforgettable celebrations. </p> <div class="tags"> <span>HD</span><span>Airbrush</span><span>Traditional</span> </div> <div class="split"> <small>3–4 Hours</small ><button data-service="0" aria-label="Explore Bridal Makeup details" > Explore → </button> </div> </div> </article> 
+<article data-images="hair2 s-hair hair1 hair" data-description="Professional hairstyling for bridal, party and festive occasions." data-name="Hair Styling" data-duration="1–2 Hours" > <button class="card"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/hair2480.webp" srcset=" assets/optimized/hair2480.webp 480w, assets/optimized/mid/hair2.webp 720w, assets/optimized/hair2900.webp 900w " sizes="(max-width:620px) 90vw, (max-width:1050px) 44vw, 30vw" alt="" /><span>Hair Styling</span> </button> <div class="info"> <p> Elegant hairstyles designed to perfectly complement your bridal and party look. </p> <div class="tags"> <span>Bridal</span><span>Party</span><span>Reception</span> </div> <div class="split"> <small>1–2 Hours</small ><button data-service="1" aria-label="Explore Hair Styling details" > Explore → </button> </div> </div> </article> 
+<article data-images="outfit outfit1 outfit2 outfit3 outfit4 outfit5" data-description="Premium bridal and occasion outfits available on rent." data-name="Outfit Rental" data-duration="Flexible" > <button class="card"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/outfit480.webp" srcset=" assets/optimized/outfit480.webp 480w, assets/optimized/mid/outfit.webp 720w, assets/optimized/outfit900.webp 900w " sizes="(max-width:620px) 90vw, (max-width:1050px) 44vw, 30vw" alt="" /><span>Outfit Rental</span> </button> <div class="info"> <p> Premium bridal and occasion wear available to complete your perfect look. </p> <div class="tags"> <span>Bridal</span><span>Reception</span><span>Party</span> </div> <div class="split"> <small>Flexible</small ><button data-service="2" aria-label="Explore Outfit Rental details" > Explore → </button> </div> </div> </article> 
+<article data-images="portfolio" data-description="Professional studio space for bridal, fashion and portfolio photoshoots." data-name="Portfolio Studio" data-duration="By Appointment" > <button class="card"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/portfolio480.webp" srcset=" assets/optimized/portfolio480.webp 480w, assets/optimized/mid/portfolio.webp 720w, assets/optimized/portfolio900.webp 900w " sizes="(max-width:620px) 90vw, (max-width:1050px) 44vw, 30vw" alt="" /><span>Portfolio Studio</span> </button> <div class="info"> <p> A professionally designed studio space for bridal, fashion and portfolio photoshoots. </p> <div class="tags"> <span>Bridal</span><span>Fashion</span><span>Photoshoot</span> </div> <div class="split"> <small>By Appointment</small ><button data-service="3" aria-label="Explore Portfolio Studio details" > Explore → </button> </div> </div> </article> 
+<article data-images="academy" data-description="Professional makeup training with practical sessions and expert guidance." data-name="Makeup Academy" data-duration="Professional Courses" id="academy" > <button class="card"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/academy480.webp" srcset=" assets/optimized/academy480.webp 480w, assets/optimized/mid/academy.webp 720w, assets/optimized/academy900.webp 900w " sizes="(max-width:620px) 90vw, (max-width:1050px) 44vw, 30vw" alt="" /><span>Makeup Academy</span> </button> <div class="info"> <p> Professional makeup training with practical learning for aspiring beauty artists. </p> <div class="tags"> <span>Training</span><span>Career</span ><span>Certification</span> </div> <div class="split"> <small>Professional Courses</small ><button data-service="4" aria-label="Explore Makeup Academy details" > Explore → </button> </div> </div> </article> 
+<article data-images="heena1 heena" data-description="Makeup for parties and special occasions. Tell us about your outfit and preferred finish." data-name="Party Makeup" data-duration="" > <button class="card"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/heena1480.webp" srcset=" assets/optimized/heena1480.webp 480w, assets/optimized/mid/heena1.webp 720w, assets/optimized/heena1900.webp 900w " sizes="(max-width:620px) 90vw, (max-width:1050px) 44vw, 30vw" alt="" /><span>Party Makeup</span> </button> <div class="info"> <p> Makeup for parties and special occasions. Tell us about your outfit and preferred finish. </p> <div class="tags"></div> <div class="split"> <small>On Request</small ><button data-service="5" aria-label="Explore Party Makeup details" > Explore → </button> </div> </div> </article> 
+<article data-images="skincare1 skincare" data-description="Explore skincare options with the studio team." data-name="Skincare" data-duration="" > <button class="card"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/skincare1480.webp" srcset=" assets/optimized/skincare1480.webp 480w, assets/optimized/mid/skincare1.webp 720w, assets/optimized/skincare1900.webp 900w " sizes="(max-width:620px) 90vw, (max-width:1050px) 44vw, 30vw" alt="" /><span>Skincare</span> </button> <div class="info"> <p>Explore skincare options with the studio team.</p> <div class="tags"></div> <div class="split"> <small>On Request</small ><button data-service="6" aria-label="Explore Skincare details"> Explore → </button> </div> </div> </article> </div> </section> 
+<section id="pricing"> <div class="heading"> <span class="badge">Bridal Experiences</span> <h2>Choose Your Bridal Experience</h2> <p> Thoughtfully designed beauty experiences for your most unforgettable celebrations. </p> </div> <div class="grid"> 
+<article class="package"> <small>Essential</small> <h3>Bridal Essentials</h3> <p> Timeless bridal artistry focused on creating a refined, elegant wedding-day look. </p> <b>On Request</b> <ul> <li>Bridal Makeup</li> <li>HD / Airbrush Options</li> <li>Personalized Look Consultation</li> </ul> <button class="line" data-book="Bridal Makeup" data-package="Bridal Essentials" > Book Experience → </button> </article> 
+<article class="package"> <strong>Most Popular</strong><small>Signature</small> <h3>Bridal Duo</h3> <p> A complete beauty pairing combining bridal makeup with professional hairstyling. </p> <b>On Request</b> <ul> <li>Bridal Makeup</li> <li>Professional Hair Styling</li> <li>Coordinated Bridal Look</li> </ul> <button class="gold" data-book="Bridal Makeup + Hair Styling" data-package="Bridal Duo" > Book Experience → </button> </article> 
+<article class="package"> <small>Complete</small> <h3>Complete Bridal Look</h3> <p> A coordinated bridal experience bringing makeup, hairstyling and outfit rental together. </p> <b>On Request</b> <ul> <li>Bridal Makeup</li> <li>Hair Styling</li> <li>Outfit Rental</li> </ul> <button class="line" data-book="Complete Bridal Look" data-package="Complete Bridal Look" > Enquire Now → </button> </article> </div> <p> Bridal packages are customized according to your event, look and requirements. <a href="https://wa.me/916299534330?text=Hello%2C%20could%20you%20share%20your%20bridal%20package%20prices%3F" >Contact us for availability and pricing.</a > </p> </section> 
+<section id="why-choose"> <div class="heading"> <span class="badge">Why House of Heena</span> <h2>Beauty Crafted Around You</h2> <p> From timeless bridal elegance to modern occasion styling, every experience is designed with artistry, comfort and confidence in mind. </p> </div> <div class="grid"> 
+<article> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M3 7l5 5 4-9 4 9 5-5-2 11H5z M6 21h12" /> </svg> <h3>Luxury Bridal Expertise</h3> <p> Elegant bridal transformations created with attention to every detail of your special day. </p> </article> 
+<article> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M12 21 3 12C-2 5 7 0 12 7 17 0 26 5 21 12Z" /> </svg> <h3>Personalized Consultation</h3> <p> Every look is thoughtfully tailored to your personality, outfit and celebration. </p> </article> 
+<article> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M2 9l5-6h10l5 6-10 12z M2 9h20M12 3 8 9l4 12 4-12z" /> </svg> <h3>Premium Studio Experience</h3> <p> Enjoy a comfortable luxury beauty space designed to make every client feel confident. </p> </article> 
+<article> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M10 4q1 9 8 9-7 1-8 9-1-8-8-9 7 0 8-9zM19 2v6M16 5h6" /> </svg> <h3>Complete Beauty Services</h3> <p> Bridal makeup, hairstyling, outfit rental, portfolio studio and beauty education under one roof. </p> </article> </div> <div class="call"> <h3>Your Beauty Journey Starts Here</h3> <p>Let's create your signature look.</p> <button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Book Consultation </button> </div> </section> 
+<section id="gallery"> <div class="heading"> <span class="badge">Portfolio</span> <h2>Moments of Beauty</h2> </div> <a class="line" href="https://www.instagram.com/house_of_heena1/" >Follow on Instagram ↗</a > <div id="browse"> <button id="back" class="line" hidden>← Back to Gallery</button> <h3 id="group" tabindex="-1" aria-live="polite"> Gallery Collections </h3> <div id="collections" class="grid"> <button class="collection" data-photos="" data-title="Bridal"> <img loading="lazy" src="assets/optimized/collections/0-card.webp" decoding="async" fetchpriority="low" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/0-small.webp 320w, assets/optimized/collections/0-card.webp 600w" alt="" /><span >Bridal<small>Timeless bridal transformations</small ><b>Explore Collection →</b></span ></button ><button class="collection" data-photos="16,17,18,19,20,1" data-title="Engagement" > <img loading="lazy" src="assets/optimized/collections/1-card.webp" decoding="async" fetchpriority="low" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/1-small.webp 320w, assets/optimized/collections/1-card.webp 600w" alt="" /><span >Engagement<small>Elegant engagement looks</small ><b>Explore Collection →</b></span ></button ><button class="collection" data-photos="21,22,2,23,24" data-title="Glam" > <img loading="lazy" src="assets/optimized/collections/2-card.webp" decoding="async" fetchpriority="low" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/2-small.webp 320w, assets/optimized/collections/2-card.webp 600w" alt="" /><span >Glam<small>Statement beauty and glamour</small ><b>Explore Collection →</b></span ></button ><button class="collection" data-photos="25,26,3,27,28" data-title="Party" > <img loading="lazy" src="assets/optimized/collections/3-card.webp" decoding="async" fetchpriority="low" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/3-small.webp 320w, assets/optimized/collections/3-card.webp 600w" alt="" /><span >Party<small>Party-ready beauty looks</small ><b>Explore Collection →</b></span ></button ><button class="collection" data-photos="29,30,4,31" data-title="Portfolio" > <img loading="lazy" src="assets/optimized/collections/4-card.webp" decoding="async" fetchpriority="low" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/4-small.webp 320w, assets/optimized/collections/4-card.webp 600w" alt="" /><span >Portfolio<small>House of Heena artistry</small ><b>Explore Collection →</b></span ></button ><button class="collection" data-photos="5,9,10,11,12" data-title="Traditional Muslim Bride" hidden > <img loading="lazy" src="assets/optimized/collections/5-card.webp" decoding="async" fetchpriority="low" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/5-small.webp 320w, assets/optimized/collections/5-card.webp 600w" alt="" /><span >Traditional Muslim Bride<small >Traditional Muslim bridal artistry</small ><b>Explore Collection →</b></span ></button ><button class="collection" data-photos="6" data-title="South Indian Bride" hidden > <img loading="lazy" src="assets/optimized/collections/6-card.webp" decoding="async" fetchpriority="low" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/6-small.webp 320w, assets/optimized/collections/6-card.webp 600w" alt="" /><span >South Indian Bride<small >South Indian bridal transformations</small ><b>Explore Collection →</b></span ></button ><button class="collection" data-photos="7,13,14,15" data-title="Bride" hidden > <img loading="lazy" src="assets/optimized/collections/7-card.webp" decoding="async" fetchpriority="low" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/7-small.webp 320w, assets/optimized/collections/7-card.webp 600w" alt="" /><span >Bride<small>Signature bridal looks</small ><b>Explore Collection →</b></span ></button ><button class="collection" data-photos="8" data-title="Wedding" hidden > <img loading="lazy" src="assets/optimized/collections/8-card.webp" decoding="async" fetchpriority="low" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/8-small.webp 320w, assets/optimized/collections/8-card.webp 600w" alt="" /><span >Wedding<small>Beautiful wedding transformations</small ><b>Explore Collection →</b></span > </button> </div> <div class="grid" id="photos"></div> </div> <h3>Studio Highlights</h3> <div id="filters"> <button aria-pressed="true">All</button ><button aria-pressed="false">Bridal</button ><button aria-pressed="false">Party</button ><button aria-pressed="false">HD</button ><button aria-pressed="false">Hair</button ><button aria-pressed="false">Skincare</button> </div> <div class="mosaic"> <button data-image="bridal" data-group="Bridal"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/bridal480.webp" srcset=" assets/optimized/bridal480.webp 480w, assets/optimized/bridal900.webp 900w " sizes="(max-width:620px) 44vw, (max-width:1050px) 43vw, 29vw" alt="Bridal makeup with a red veil and gold jewellery" /><span>Royal Bridal</span></button ><button data-image="heena" data-group="Party"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/heena480.webp" srcset=" assets/optimized/heena480.webp 480w, assets/optimized/heena900.webp 900w " sizes="(max-width:620px) 44vw, (max-width:1050px) 43vw, 29vw" alt="Soft gold eye makeup and loose curls" /><span>Party Glam</span></button ><button data-image="bride1" data-group="Bridal"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/bride1480.webp" srcset=" assets/optimized/bride1480.webp 480w, assets/optimized/bride1900.webp 900w " sizes="(max-width:620px) 44vw, (max-width:1050px) 43vw, 29vw" alt="Red bridal veil and defined eyes" /><span>Bridal Makeup</span></button ><button data-image="juhi" data-group="HD"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/juhi480.webp" srcset=" assets/optimized/juhi480.webp 480w, assets/optimized/juhi900.webp 900w " sizes="(max-width:620px) 44vw, (max-width:1050px) 43vw, 29vw" alt="Gold shimmer and a pink lip" /><span>HD Makeup</span></button ><button data-image="nisha" data-group="HD"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/nisha480.webp" srcset=" assets/optimized/nisha480.webp 480w, assets/optimized/nisha900.webp 900w " sizes="(max-width:620px) 44vw, (max-width:1050px) 43vw, 29vw" alt="Reception look beneath a chandelier" /><span>Reception Look</span></button ><button data-image="bride2" data-group="Bridal"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/bride2480.webp" srcset=" assets/optimized/bride2480.webp 480w, assets/optimized/bride2900.webp 900w " sizes="(max-width:620px) 44vw, (max-width:1050px) 43vw, 29vw" alt="Classic red lip with a silk sari" /><span>Bridal Portrait</span></button ><button data-image="hair" data-group="Hair"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/hair480.webp" srcset=" assets/optimized/hair480.webp 480w, assets/optimized/hair900.webp 900w " sizes="(max-width:620px) 44vw, (max-width:1050px) 43vw, 29vw" alt="Black and white portrait with flowing hair" /><span>Hair Styling</span></button ><button data-image="skincare" data-group="Skincare"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/skincare480.webp" srcset=" assets/optimized/skincare480.webp 480w, assets/optimized/skincare900.webp 900w " sizes="(max-width:620px) 44vw, (max-width:1050px) 43vw, 29vw" alt="Close-up of glowing skin" /><span>Skin Care</span></button ><button data-image="heena1" data-group="Party"> <img loading="lazy" fetchpriority="low"  src="assets/optimized/heena1480.webp" srcset=" assets/optimized/heena1480.webp 480w, assets/optimized/heena1900.webp 900w " sizes="(max-width:620px) 44vw, (max-width:1050px) 43vw, 29vw" alt="Artist preparing a client for an occasion" /><span>Party Makeup</span> </button> </div> </section> 
+<section id="team"> <div class="heading"> <span class="badge">The Founder</span> <h2>Meet the Founder</h2> <p> Behind every transformation is an artist who understands that beauty is personal, expressive, and uniquely yours. </p> </div> <button class="artist" aria-haspopup="dialog"> <img src="assets/optimized/collections/32-card.webp" decoding="async" sizes="(max-width:620px) 90vw, (max-width:1050px) 43vw, 30vw" srcset="assets/optimized/collections/32-small.webp 320w, assets/optimized/collections/32-card.webp 600w" loading="lazy" alt="Heena Khan" /><span class="info" ><small>Founder &amp; Bridal Makeup Artist</small ><strong>Heena Khan</strong>Bridal Makeup • HD Makeup • Beauty Transformations<b>View Artist →</b></span > </button> </section> 
+<section id="reviews"> <div class="heading"> <span class="badge">Client Love</span> <h2>Loved by Our Clients</h2> <p> Every transformation is personal. Here's what our clients have to say about their House of Heena experience. </p> </div> <p class="rating"><b>★★★★★ 5.0</b> Client Experience Rating</p> <div class="grid"> 
+<article> <b aria-label="5 stars">★★★★★</b> <blockquote> My engagement look turned out so beautiful! ❤️ HD makeup was flawless and the hair styling completed the whole look perfectly. I wanted something elegant but still very much me, and that’s exactly what I got. I felt so confident throughout the day. </blockquote> <h3>Jaya</h3> <small>Engagement • Makeup + Hair</small> </article> 
+<article> <b aria-label="5 stars">★★★★★</b> <blockquote> Wedding day pe makeup ko lekar thodi nervous thi, but House of Heena made everything so comfortable. The HD makeup looked beautiful and the hair was exactly how I wanted. I felt like the best version of myself on my wedding day. ✨ </blockquote> <h3>Amrita</h3> <small>Wedding • HD Makeup + Hair</small> </article> 
+<article> <b aria-label="5 stars">★★★★★</b> <blockquote> Loved my engagement party look! The makeup was glamorous without feeling too much, and the hair styling went perfectly with my outfit. Everything came together so nicely. Definitely loved the final look! 💕 </blockquote> <h3>Akansha</h3> <small>Engagement • Makeup and Hair</small> </article> 
+<article> <b aria-label="5 stars">★★★★★</b> <blockquote> Mere wedding look ke liye I wanted something elegant, polished and long-lasting, and I absolutely loved the result. The HD makeup looked gorgeous and the hair was done beautifully. I felt so happy and confident on my special day. ❤️ </blockquote> <h3>Insha</h3> <small>Wedding • HD Makeup and Hair</small> </article> 
+<article> <b aria-label="5 stars">★★★★★</b> <blockquote> Reception ke liye I wanted a look that was elegant and a little glamorous, and it came out exactly the way I imagined. The HD makeup looked beautiful and the hair styling complemented the whole outfit. Really happy with the final look! ✨ </blockquote> <h3>Zeba</h3> <small>Reception • Makeup and Hair</small> </article> </div> <div class="call"> <h3>Ready to create your own beauty story?</h3> <button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Book Your Experience </button> </div> </section> 
+<section id="location"> <div class="heading"> <span class="badge">Visit House of Heena</span> <h2>Come Visit Us</h2> <p> Step into a space where beauty, confidence and luxury come together under one roof. </p> </div> <div class="duo"> 
+<article> <small>Our Studio</small> <h3>House of Heena</h3> <address> Chunauti Kuan, Phulwari Sharif<br />Khagaul Road, NH-139<br />Muskan Market, 2nd Floor<br />Near Central Bank, Patna, Bihar – 801505 </address> <a class="line" href="tel:+916299534330">Call Us · 6299534330</a> <a class="line" href="https://wa.me/916299534330">WhatsApp Us</a> <p>Open daily · 10:00 AM – 8:00 PM</p> <button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Book Appointment </button> </article> 
+<article> <small>Find Us</small> <div id="map"><button class="line">Show Google Map</button></div> <a href="https://www.google.com/maps/search/?api=1&amp;query=House+of+Heena+Muskan+Market+Chunauti+Kuan+Phulwari+Sharif+Patna+801505" >Get Directions ↗</a > · <a href="https://wa.me/916299534330?text=Please%20share%20your%20studio%20location" >Request location pin ↗</a > </article> </div> <div class="call"> <h3>Luxury Beauty Studio in Phulwari Sharif, Patna</h3> <p> Located in Phulwari Sharif, Patna, House of Heena is a luxury beauty studio offering bridal makeup, HD makeup, hairstyling, outfit rental, portfolio studio experiences and professional makeup training. </p> <button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Book Your Appointment </button> </div> </section> 
+<section id="faq"> <div class="heading"> <span class="badge">Good to Know</span> <h2>Frequently Asked Questions</h2> <p> Everything you need to know before your House of Heena beauty experience. </p> </div> <details> <summary>How do I book an appointment?</summary> <p> You can book directly through the appointment form on our website. Choose your service, preferred date and time, then submit your request through WhatsApp for confirmation. </p> </details> <details> <summary>What beauty services do you offer?</summary> <p> House of Heena offers bridal makeup, hair styling, outfit rental, portfolio studio experiences and professional makeup academy training. </p> </details> <details> <summary>How long does bridal makeup take?</summary> <p> A bridal makeup appointment generally takes around 3–4 hours. The exact duration may vary depending on the selected look and requirements. </p> </details> <details> <summary>Can I book hair styling along with makeup?</summary> <p> Yes. Hair styling can be selected as a separate service and can be discussed along with your makeup requirements when booking. </p> </details> <details> <summary>Do you offer outfit rentals?</summary> <p> Yes. Premium bridal and occasion outfits are available through our outfit rental service. Availability can be discussed when you enquire. </p> </details> <details> <summary> Where is House of Heena located in Phulwari Sharif, Patna? </summary> <p> House of Heena is a luxury beauty studio located at Chunauti Kuan, Phulwari Sharif, Khagaul Road, NH-139, Muskan Market, 2nd Floor, near Central Bank, Patna, Bihar – 801505. </p> </details> <h3>Still have a question?</h3> <button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Talk to Us &amp; Book </button> </section> <div class="banner"> <h2>Ready for your glow-up?</h2> <button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Secure Your Appointment </button> </div> </main> <footer> <div> <a class="brand" href="#hero" ><img width="48" height="48" src="assets/optimized/logo96.webp" alt="" /><span aria-hidden="true" class="monogram">H</span ><span >House of <b>Heena</b ><small>Luxury Beauty Studio &amp; Academy</small></span ></a > <p> Beauty, confidence and artistry brought together under one roof. Crafted for brides, celebrations and every beautiful moment in between. </p> <button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Book Your Appointment </button> </div> <nav aria-label="Explore"> <b>Explore</b><a href="#services">Services</a ><a href="#gallery">Gallery</a><a href="#team">Founder</a ><a href="#pricing">Pricing</a><a href="#academy">Academy</a ><a href="#location">Visit Us</a><a href="#reviews">Reviews</a ><a href="#faq">FAQ</a> </nav> <div> <b>Services</b><button data-service="0">Bridal Makeup</button ><button data-service="1">Hair Styling</button ><button data-service="2">Outfit Rental</button ><button data-service="3">Portfolio Studio</button ><button data-service="4">Makeup Academy</button ><button data-service="5">Party Makeup</button ><button data-service="6">Skincare</button> </div> <div> <b>Visit Us</b> <address> Chunauti Kuan, Phulwari Sharif<br />Khagaul Road, NH-139<br />Muskan Market, 2nd Floor<br />Near Central Bank, Patna, Bihar – 801505 </address> <a href="https://www.google.com/maps/search/?api=1&amp;query=House+of+Heena+Muskan+Market+Chunauti+Kuan+Phulwari+Sharif+Patna+801505" >Get Directions ↗</a ><a href="tel:+916299534330">+91 62995 34330</a><b>Open Daily</b>10:00 AM – 8:00 PM<a href="https://www.instagram.com/house_of_heena1/" >Instagram ↗</a ><a href="https://wa.me/916299534330">WhatsApp ↗</a> </div> <small >© <span id="year">2026</span> House of Heena. All Rights Reserved. Patna, Bihar. <a href="#hero">Back to top ↑</a></small > </footer> <aside aria-label="Quick contact"><a class="chat" href="https://wa.me/916299534330?text=Hello%20House%20of%20Heena%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services." aria-label="Chat with us on WhatsApp" ><svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 17a10 10 0 1 1 4 3l-6 2z M8 7q-2 2 2 6t7 3l-3-3-2 1-3-3 1-2z" /></svg ><span>Chat with us</span></a > <div class="dock"> <a href="tel:+916299534330">Call</a ><a href="https://wa.me/916299534330">WhatsApp</a ><button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Book </button> </div> 
+</aside><dialog id="artist" aria-labelledby="founder"> <button class="round close" aria-label="Close">×</button ><img data-src="assets/optimized/collections/32.webp" loading="lazy" alt="Heena Khan" /> <div class="panel"> <small>Founder &amp; Bridal Makeup Artist</small> <h2 id="founder">Heena Khan</h2> <p>Freelance Makeup Artist</p> <p>4+ Years of Professional Experience</p> <b>Specialties</b> <p>Bridal Makeup • HD Makeup • Beauty Transformations</p> <button data-book data-founder class="gold">Book an Appointment</button> </div> </dialog> 
+<dialog id="viewer" aria-labelledby="caption"> <button class="round close" aria-label="Close">×</button ><img id="photo" alt="" draggable="false" /> <div class="panel"> <small id="kind"></small> <h2 id="caption"></h2> <p></p> <div id="terms"></div> <div class="controls"> <button class="round prev" aria-label="Previous image">←</button ><output></output ><button class="round next" aria-label="Next image">→</button> </div> <div id="thumbs"></div> <button class="gold" data-book=""> <svg aria-hidden="true" viewBox="0 0 24 24"> <path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 15l3 3 5-5" /></svg >Book Appointment </button> </div> </dialog> 
+<dialog id="booking" aria-labelledby="request"> <button class="round close" aria-label="Close">×</button> <h2 id="request">Book Your Appointment</h2> <p id="experience" hidden></p> <form method="dialog"> <label >Full Name<input name="client" autocomplete="name" maxlength="80" required /></label ><label >Phone Number<input type="tel" name="phone" autocomplete="tel" placeholder="+91 or 10 digits" required /></label> <label class="wide" >Select Service<select name="service" required> <option value="">Choose a Service</option> <option>Bridal Makeup</option> <option>Hair Styling</option> <option>Outfit Rental</option> <option>Portfolio Studio</option> <option>Makeup Academy</option> <option>Party Makeup</option> <option>Skincare</option> <option>Bridal Makeup + Hair Styling</option> <option>Complete Bridal Look</option> </select></label > <label class="wide" >Preferred Artist<select name="artist"> <option value="">Choose an Artist</option> <option value="Heena Khan"> Heena Khan — Founder &amp; Bridal Makeup Artist </option> <option>Any Available Artist</option> </select></label > <label>Preferred Date<input name="day" type="date" required /></label ><label >Preferred Time (IST)<select name="slot" required> <option value="">Select a time</option> <option value="10:00">10:00 AM</option> <option value="10:30">10:30 AM</option> <option value="11:00">11:00 AM</option> <option value="11:30">11:30 AM</option> <option value="12:00">12:00 PM</option> <option value="12:30">12:30 PM</option> <option value="13:00">1:00 PM</option> <option value="13:30">1:30 PM</option> <option value="14:00">2:00 PM</option> <option value="14:30">2:30 PM</option> <option value="15:00">3:00 PM</option> <option value="15:30">3:30 PM</option> <option value="16:00">4:00 PM</option> <option value="16:30">4:30 PM</option> <option value="17:00">5:00 PM</option> <option value="17:30">5:30 PM</option> <option value="18:00">6:00 PM</option> <option value="18:30">6:30 PM</option> <option value="19:00">7:00 PM</option> <option value="19:30">7:30 PM</option> <option value="20:00">8:00 PM</option> </select></label > <label class="wide" >Additional Notes<textarea name="notes" maxlength="500"></textarea> </label> <p class="wide"> Send your request in WhatsApp. House of Heena will confirm availability. </p> <button class="gold wide">Continue to WhatsApp ↗</button ><a class="wide" id="fallback" hidden >Request ready · Open WhatsApp to send ↗</a > </form> </dialog> </body> </html> 
