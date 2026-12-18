@@ -69,12 +69,26 @@
     >
 
     <!-- Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
-        rel="stylesheet"
-    >
+    <link rel="preload" href="assets/service-fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/service-fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
 
     <style>
+        @font-face {
+            font-family: "DM Sans";
+            font-weight: 300 700;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/dm-sans.woff2") format("woff2");
+        }
+
+        @font-face {
+            font-family: "Playfair Display";
+            font-weight: 400 600;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/playfair-display.woff2") format("woff2");
+        }
+
         :root {
             --black: #0a0a0a;
             --cream: #f8f5f0;
@@ -243,14 +257,25 @@
 
         .hero-image {
             min-height: 78vh;
-            background-image:
-                linear-gradient(
+            position: relative;
+        }
+
+        .hero-image img,
+        .hero-image::after {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-image::after {
+            content: "";
+            pointer-events: none;
+            background: linear-gradient(
                     rgba(0,0,0,0.1),
                     rgba(0,0,0,0.25)
-                ),
-                url("assets/services/hair/hair2.webp");
-            background-size: cover;
-            background-position: center;
+                );
         }
 
         /* CONTENT */
@@ -290,6 +315,7 @@
 
         .intro-image img {
             width: 100%;
+            height: auto;
             aspect-ratio: 4 / 5;
             object-fit: cover;
         }
@@ -430,6 +456,7 @@
 
         .gallery-grid img {
             width: 100%;
+            height: auto;
             aspect-ratio: 4 / 5;
             object-fit: cover;
         }
@@ -784,6 +811,15 @@
         height: 260px !important;
     }
 }
+
+        /* Deeper gold for small labels on white and cream only. */
+        .intro .eyebrow,
+        section:not(.highlights) > .container > .section-heading .eyebrow,
+        .service-number,
+        .location .eyebrow,
+        .location .map-link {
+            color: #866831;
+        }
     </style>
 
     <!-- Local Business / Service Structured Data -->
@@ -863,6 +899,7 @@
 
 
     <!-- HERO -->
+    <main>
     <header class="hero">
 
         <div class="hero-content">
@@ -904,7 +941,14 @@
 
         </div>
 
-        <div class="hero-image"></div>
+        <div class="hero-image">
+            <img
+                src="assets/services/hair/hair2.webp"
+                alt=""
+                width="1023" height="1537"
+                fetchpriority="high"
+            >
+        </div>
 
     </header>
 
@@ -918,7 +962,13 @@
                 <img
                     src="assets/services/hair/hair.webp"
                     alt="Hair styling by House of Heena in Patna"
-                    loading="lazy"
+                    width="3776" height="6720"
+                    srcset="assets/service-images/hair-480.webp 480w,
+                            assets/service-images/hair-800.webp 800w,
+                            assets/service-images/hair-1200.webp 1200w,
+                            assets/services/hair/hair.webp 3776w"
+                    sizes="(max-width: 850px) 92vw, min(560px, calc(46vw - 30px))"
+                    loading="lazy" decoding="async" fetchpriority="low"
                 >
             </div>
 
@@ -1107,17 +1157,33 @@
     <img
         src="assets/services/hair/hair.webp"
         alt="Professional hair styling in Patna by House of Heena"
-        loading="lazy">
+        width="3776" height="6720"
+        srcset="assets/service-images/hair-480.webp 480w,
+                assets/service-images/hair-800.webp 800w,
+                assets/service-images/hair-1200.webp 1200w,
+                assets/services/hair/hair.webp 3776w"
+        sizes="(max-width: 550px) 92vw, (max-width: 850px) calc(46vw - 9px), min(382px, calc(30.667vw - 12px))"
+        loading="lazy" decoding="async" fetchpriority="low"
+    >
 
     <img
         src="assets/services/hair/hair1.webp"
         alt="Elegant occasion hairstyle by House of Heena"
-        loading="lazy">
+        width="3776" height="6720"
+        srcset="assets/service-images/hair1-480.webp 480w,
+                assets/service-images/hair1-800.webp 800w,
+                assets/service-images/hair1-1200.webp 1200w,
+                assets/services/hair/hair1.webp 3776w"
+        sizes="(max-width: 550px) 92vw, (max-width: 850px) calc(46vw - 9px), min(382px, calc(30.667vw - 12px))"
+        loading="lazy" decoding="async" fetchpriority="low"
+    >
 
     <img
         src="assets/services/hair/hair2.webp"
         alt="Bridal hair styling in Patna by House of Heena"
-        loading="lazy">
+        width="1023" height="1537"
+        loading="lazy" decoding="async" fetchpriority="low"
+    >
 
 </div>
 
@@ -1297,6 +1363,8 @@ parties and special occasions in Patna.
 
 
     <!-- FOOTER -->
+    </main>
+
     <footer>
 
         <div class="container">

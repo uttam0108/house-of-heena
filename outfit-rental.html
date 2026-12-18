@@ -70,13 +70,28 @@
     >
 
     <!-- Google Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
-        rel="stylesheet"
-    >
+    <link rel="preload" href="assets/service-fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/service-fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Main Styles -->
     <style>
+        picture { display: contents; }
+        @font-face {
+            font-family: "DM Sans";
+            font-weight: 300 700;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/dm-sans.woff2") format("woff2");
+        }
+
+        @font-face {
+            font-family: "Playfair Display";
+            font-weight: 400 600;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/playfair-display.woff2") format("woff2");
+        }
+
 
         /* =========================================
            HOUSE OF HEENA
@@ -277,6 +292,7 @@
         }
 
         .hero-image img {
+            aspect-ratio: 1122 / 1402;
             width: 100%;
             height: 100%;
             object-fit: cover;
@@ -847,6 +863,26 @@
             }
         }
 @media (max-width: 345px) { .nav { gap: 6px; } }
+
+        /* Keep the brighter accent on dark backgrounds. */
+        .intro-content .eyebrow,
+        .outfit-benefits-heading .eyebrow,
+        .benefit-number,
+        .location .eyebrow,
+        .location .map-link {
+            color: #866831;
+        }
+
+        .outfit-benefits-heading h2 span {
+            color: #aa823c;
+        }
+
+        .footer-text {
+            color: #7b7b7b;
+        }
+        @media (min-width: 701px) and (max-width: 750px) {
+            .nav-links { gap: 20px; }
+        }
     </style>
 
 <!-- Outfit Rental Service Structured Data -->
@@ -920,6 +956,7 @@
          HERO
          ========================================= -->
 
+    <main>
     <section class="hero">
 
         <div class="hero-content">
@@ -956,10 +993,21 @@
 
         <div class="hero-image">
 
-            <img
-                src="assets/services/outfit/outfit.webp"
-                alt="Luxury bridal outfit rental in Patna at House of Heena"
-            >
+            <picture>
+                <source type="image/avif"
+                    srcset="assets/service-images/outfit-800.avif 800w,
+                            assets/service-images/outfit-1122.avif 1122w"
+                    sizes="(max-width: 1000px) 100vw, 50vw">
+                <img
+                    src="assets/services/outfit/outfit.webp"
+                    alt="Luxury bridal outfit rental in Patna at House of Heena"
+                    width="1122" height="1402"
+                    srcset="assets/service-images/outfit-800.webp 800w,
+                            assets/services/outfit/outfit.webp 1122w"
+                    sizes="(max-width: 1000px) 100vw, 50vw"
+                    fetchpriority="high"
+                >
+            </picture>
 
         </div>
 
@@ -1059,60 +1107,93 @@
             <div class="gallery-grid">
 
                 <div class="gallery-item">
-                    <img
-                        src="assets/services/outfit/outfit.webp"
-                        alt="Luxury bridal outfit rental in Phulwari Sharif Patna"
-                        loading="lazy"
-                    >
+                    <picture>
+                        <source type="image/avif"
+                            srcset="assets/service-images/outfit-480.avif 480w,
+                                    assets/service-images/outfit-720.avif 720w,
+                                    assets/service-images/outfit-800.avif 800w,
+                                    assets/service-images/outfit-1122.avif 1122w"
+                            sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))">
+                        <img
+                            src="assets/services/outfit/outfit.webp"
+                            alt="Luxury bridal outfit rental in Phulwari Sharif Patna"
+                            width="1122" height="1402"
+                            srcset="assets/service-images/outfit-480.webp 480w,
+                                    assets/service-images/outfit-800.webp 800w,
+                                    assets/services/outfit/outfit.webp 1122w"
+                            sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
+                            loading="lazy" decoding="async" fetchpriority="low"
+                        >
+                    </picture>
                 </div>
 
                 <div class="gallery-item">
                     <img
                         src="assets/services/outfit/outfit1.webp"
-                        srcset="assets/optimized/outfit1900.webp 900w, assets/optimized/outfit11600.webp 1600w, assets/services/outfit/outfit1.webp 3345w"
-                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
                         alt="Bridal outfit rental in Patna by House of Heena"
-                        loading="lazy"
+                        width="3345" height="5017"
+                        srcset="assets/service-images/outfit1-480.webp 480w,
+                                assets/optimized/outfit1900.webp 900w,
+                                assets/optimized/outfit11600.webp 1600w,
+                                assets/services/outfit/outfit1.webp 3345w"
+                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
                 <div class="gallery-item">
                     <img
                         src="assets/services/outfit/outfit2.webp"
-                        srcset="assets/optimized/outfit2900.webp 900w, assets/optimized/outfit21600.webp 1600w, assets/services/outfit/outfit2.webp 3840w"
-                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
                         alt="Elegant wedding outfit rental in Patna"
-                        loading="lazy"
+                        width="3840" height="5760"
+                        srcset="assets/service-images/outfit2-480.webp 480w,
+                                assets/optimized/outfit2900.webp 900w,
+                                assets/optimized/outfit21600.webp 1600w,
+                                assets/services/outfit/outfit2.webp 3840w"
+                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
                 <div class="gallery-item">
                     <img
                         src="assets/services/outfit/outfit3.webp"
-                        srcset="assets/optimized/outfit3900.webp 900w, assets/optimized/outfit31600.webp 1600w, assets/services/outfit/outfit3.webp 4480w"
-                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
                         alt="Traditional bridal outfit rental in Phulwari Sharif"
-                        loading="lazy"
+                        width="4480" height="6720"
+                        srcset="assets/service-images/outfit3-480.webp 480w,
+                                assets/optimized/outfit3900.webp 900w,
+                                assets/optimized/outfit31600.webp 1600w,
+                                assets/services/outfit/outfit3.webp 4480w"
+                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
                 <div class="gallery-item">
                     <img
                         src="assets/services/outfit/outfit4.webp"
-                        srcset="assets/optimized/outfit4900.webp 900w, assets/optimized/outfit41600.webp 1600w, assets/services/outfit/outfit4.webp 4160w"
-                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
                         alt="Premium reception outfit rental in Patna"
-                        loading="lazy"
+                        width="4160" height="6240"
+                        srcset="assets/service-images/outfit4-480.webp 480w,
+                                assets/optimized/outfit4900.webp 900w,
+                                assets/optimized/outfit41600.webp 1600w,
+                                assets/services/outfit/outfit4.webp 4160w"
+                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
                 <div class="gallery-item">
                     <img
                         src="assets/services/outfit/outfit5.webp"
-                        srcset="assets/optimized/outfit5900.webp 900w, assets/optimized/outfit51600.webp 1600w, assets/services/outfit/outfit5.webp 4160w"
-                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
                         alt="Luxury occasion outfit rental by House of Heena"
-                        loading="lazy"
+                        width="4160" height="6240"
+                        srcset="assets/service-images/outfit5-480.webp 480w,
+                                assets/optimized/outfit5900.webp 900w,
+                                assets/optimized/outfit51600.webp 1600w,
+                                assets/services/outfit/outfit5.webp 4160w"
+                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(383px, calc(30.667vw - 11px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
@@ -1204,7 +1285,7 @@
 
             <div>
 
-                <div class="eyebrow" style="color:#ad8744;">
+                <div class="eyebrow">
                     Visit House of Heena
                 </div>
 
@@ -1334,6 +1415,8 @@
     <!-- =========================================
          FOOTER
          ========================================= -->
+
+    </main>
 
     <footer>
 

@@ -70,12 +70,28 @@
     >
 
     <!-- Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
-        rel="stylesheet"
-    >
+    <link rel="preload" href="assets/service-fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/service-fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
 
     <style>
+        picture { display: contents; }
+        .gallery-grid > picture { display: block; min-width: 0; }
+        @font-face {
+            font-family: "DM Sans";
+            font-weight: 300 700;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/dm-sans.woff2") format("woff2");
+        }
+
+        @font-face {
+            font-family: "Playfair Display";
+            font-weight: 400 600;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/playfair-display.woff2") format("woff2");
+        }
+
         :root {
             --black: #0a0a0a;
             --cream: #f8f5f0;
@@ -244,14 +260,25 @@
 
         .hero-image {
             min-height: 78vh;
-            background-image:
-                linear-gradient(
+            position: relative;
+        }
+
+        .hero-image img,
+        .hero-image::after {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-image::after {
+            content: "";
+            pointer-events: none;
+            background: linear-gradient(
                     rgba(0,0,0,0.1),
                     rgba(0,0,0,0.25)
-                ),
-                url("assets/services/bridal/bridal.webp");
-            background-size: cover;
-            background-position: center;
+                );
         }
 
         /* CONTENT */
@@ -291,6 +318,7 @@
 
         .intro-image img {
             width: 100%;
+            height: auto;
             aspect-ratio: 4 / 5;
             object-fit: cover;
         }
@@ -482,6 +510,7 @@
 
         .gallery-grid img {
             width: 100%;
+            height: auto;
             aspect-ratio: 4 / 5;
             object-fit: cover;
         }
@@ -836,6 +865,15 @@
         height: 260px !important;
     }
 }
+
+        /* Deeper gold for small labels on white and cream only. */
+        .intro .eyebrow,
+        section:not(.highlights) > .container > .section-heading .eyebrow,
+        .service-number,
+        .location .eyebrow,
+        .location .map-link {
+            color: #866831;
+        }
     </style>
 
     <!-- Bridal Makeup Service Structured Data -->
@@ -915,6 +953,7 @@
 
 
     <!-- HERO -->
+    <main>
     <header class="hero">
 
         <div class="hero-content">
@@ -956,7 +995,26 @@
 
         </div>
 
-        <div class="hero-image"></div>
+        <div class="hero-image">
+            <picture>
+                <source type="image/avif"
+                    srcset="assets/service-images/bridal-800.avif 800w,
+                            assets/service-images/bridal-960.avif 960w,
+                            assets/service-images/bridal-1440.avif 1440w,
+                            assets/services/bridal/bridal.webp 3840w"
+                    sizes="(max-width: 850px) max(100vw, 37vh), max(50vw, 52vh)">
+                <img
+                    src="assets/services/bridal/bridal.webp"
+                    alt=""
+                    width="3840" height="5760"
+                    srcset="assets/service-images/bridal-800.webp 800w,
+                            assets/service-images/bridal-1200.webp 1200w,
+                            assets/services/bridal/bridal.webp 3840w"
+                    sizes="(max-width: 850px) max(100vw, 37vh), max(50vw, 52vh)"
+                    fetchpriority="high"
+                >
+            </picture>
+        </div>
 
     </header>
 
@@ -967,11 +1025,24 @@
         <div class="container intro-grid">
 
             <div class="intro-image">
-                <img
-                    src="assets/services/bridal/bride1.webp"
-                    alt="Bridal makeup by House of Heena in Patna"
-                    loading="lazy"
-                >
+                <picture>
+                    <source type="image/avif"
+                        srcset="assets/service-images/bride1-480.avif 480w,
+                                assets/service-images/bride1-720.avif 720w,
+                                assets/service-images/bride1-1080.avif 1080w,
+                                assets/services/bridal/bride1.webp 1280w"
+                        sizes="(max-width: 850px) 92vw, min(560px, calc(46vw - 30px))">
+                    <img
+                        src="assets/services/bridal/bride1.webp"
+                        alt="Bridal makeup by House of Heena in Patna"
+                        width="1280" height="1920"
+                        srcset="assets/service-images/bride1-480.webp 480w,
+                                assets/service-images/bride1-800.webp 800w,
+                                assets/services/bridal/bride1.webp 1280w"
+                        sizes="(max-width: 850px) 92vw, min(560px, calc(46vw - 30px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
+                    >
+                </picture>
             </div>
 
             <div class="intro-text">
@@ -1202,22 +1273,56 @@
 
             <div class="gallery-grid">
 
-                <img
-                    src="assets/services/bridal/bridal.webp"
-                    alt="Luxury bridal makeup in Patna by House of Heena"
-                    loading="lazy"
-                >
+                <picture>
+                    <source type="image/avif"
+                        srcset="assets/service-images/bridal-480.avif 480w,
+                                assets/service-images/bridal-720.avif 720w,
+                                assets/service-images/bridal-800.avif 800w,
+                                assets/service-images/bridal-960.avif 960w,
+                                assets/service-images/bridal-1440.avif 1440w,
+                                assets/services/bridal/bridal.webp 3840w"
+                        sizes="(max-width: 550px) 92vw, (max-width: 850px) calc(46vw - 9px), min(382px, calc(30.667vw - 12px))">
+                    <img
+                        src="assets/services/bridal/bridal.webp"
+                        alt="Luxury bridal makeup in Patna by House of Heena"
+                        width="3840" height="5760"
+                        srcset="assets/service-images/bridal-480.webp 480w,
+                                assets/service-images/bridal-800.webp 800w,
+                                assets/service-images/bridal-1200.webp 1200w,
+                                assets/services/bridal/bridal.webp 3840w"
+                        sizes="(max-width: 550px) 92vw, (max-width: 850px) calc(46vw - 9px), min(382px, calc(30.667vw - 12px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
+                    >
+                </picture>
 
-                <img
-                    src="assets/services/bridal/bride1.webp"
-                    alt="Bridal makeup look by House of Heena Patna"
-                    loading="lazy"
-                >
+                <picture>
+                    <source type="image/avif"
+                        srcset="assets/service-images/bride1-480.avif 480w,
+                                assets/service-images/bride1-720.avif 720w,
+                                assets/service-images/bride1-1080.avif 1080w,
+                                assets/services/bridal/bride1.webp 1280w"
+                        sizes="(max-width: 550px) 92vw, (max-width: 850px) calc(46vw - 9px), min(382px, calc(30.667vw - 12px))">
+                    <img
+                        src="assets/services/bridal/bride1.webp"
+                        alt="Bridal makeup look by House of Heena Patna"
+                        width="1280" height="1920"
+                        srcset="assets/service-images/bride1-480.webp 480w,
+                                assets/service-images/bride1-800.webp 800w,
+                                assets/services/bridal/bride1.webp 1280w"
+                        sizes="(max-width: 550px) 92vw, (max-width: 850px) calc(46vw - 9px), min(382px, calc(30.667vw - 12px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
+                    >
+                </picture>
 
                 <img
                     src="assets/services/bridal/bride2.webp"
                     alt="Bridal beauty look by House of Heena in Patna"
-                    loading="lazy"
+                    width="1280" height="1920"
+                    srcset="assets/service-images/bride2-480.webp 480w,
+                            assets/service-images/bride2-800.webp 800w,
+                            assets/services/bridal/bride2.webp 1280w"
+                    sizes="(max-width: 550px) 92vw, (max-width: 850px) calc(46vw - 9px), min(382px, calc(30.667vw - 12px))"
+                    loading="lazy" decoding="async" fetchpriority="low"
                 >
 
             </div>
@@ -1259,7 +1364,8 @@
                     <img
                         src="assets/services/hair/hair2.webp"
                         alt="Bridal hair styling in Patna by House of Heena"
-                        loading="lazy"
+                        width="1023" height="1537"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
@@ -1291,11 +1397,23 @@
             <a href="outfit-rental.html" class="complete-look-card">
 
                 <div class="complete-look-image">
-                    <img
-                        src="assets/services/outfit/outfit.webp"
-                        alt="Bridal outfit rental in Patna by House of Heena"
-                        loading="lazy"
-                    >
+                    <picture>
+                        <source type="image/avif"
+                            srcset="assets/service-images/outfit-480.avif 480w,
+                                    assets/service-images/outfit-720.avif 720w,
+                                    assets/service-images/outfit-1122.avif 1122w"
+                            sizes="(max-width: 600px) 86vw, (max-width: 1000px) 44vw, 280px">
+                        <img
+                            src="assets/services/outfit/outfit.webp"
+                            alt="Bridal outfit rental in Patna by House of Heena"
+                            width="1122" height="1402"
+                            srcset="assets/service-images/outfit-480.webp 480w,
+                                    assets/service-images/outfit-800.webp 800w,
+                                    assets/services/outfit/outfit.webp 1122w"
+                            sizes="(max-width: 600px) 86vw, (max-width: 1000px) 44vw, 280px"
+                            loading="lazy" decoding="async" fetchpriority="low"
+                        >
+                    </picture>
                 </div>
 
                 <div class="complete-look-content">
@@ -1329,7 +1447,12 @@
                     <img
                         src="assets/services/portfolioshoot/portfolio.webp"
                         alt="Professional portfolio studio in Patna"
-                        loading="lazy"
+                        width="1024" height="1536"
+                        srcset="assets/service-images/portfolio-480.webp 480w,
+                                assets/service-images/portfolio-800.webp 800w,
+                                assets/services/portfolioshoot/portfolio.webp 1024w"
+                        sizes="(max-width: 600px) 86vw, (max-width: 1000px) 44vw, 280px"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
@@ -1362,7 +1485,8 @@
         <img
             src="assets/services/academy/academy.webp"
             alt="Professional makeup academy in Patna"
-            loading="lazy"
+            width="1536" height="1024"
+            loading="lazy" decoding="async" fetchpriority="low"
         >
     </div>
 
@@ -1570,6 +1694,8 @@
 
 
     <!-- FOOTER -->
+    </main>
+
     <footer>
 
         <div class="container">

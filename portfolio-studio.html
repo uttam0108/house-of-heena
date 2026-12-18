@@ -72,12 +72,26 @@
     >
 
     <!-- Google Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
-        rel="stylesheet"
-    >
+    <link rel="preload" href="assets/service-fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/service-fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
 
     <style>
+        @font-face {
+            font-family: "DM Sans";
+            font-weight: 300 700;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/dm-sans.woff2") format("woff2");
+        }
+
+        @font-face {
+            font-family: "Playfair Display";
+            font-weight: 400 600;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/playfair-display.woff2") format("woff2");
+        }
+
 
         /* =========================================
            HOUSE OF HEENA
@@ -739,6 +753,26 @@
         }
 
     @media (max-width: 345px) { .nav { gap: 6px; } }
+
+        /* Keep the brighter accent on dark backgrounds. */
+        .intro-content .eyebrow,
+        .studio-benefits-heading .eyebrow,
+        .benefit-number,
+        .location .eyebrow,
+        .location .map-link {
+            color: #866831;
+        }
+
+        .studio-benefits-heading h2 span {
+            color: #aa823c;
+        }
+
+        .footer-text {
+            color: #7b7b7b;
+        }
+        @media (min-width: 701px) and (max-width: 750px) {
+            .nav-links { gap: 20px; }
+        }
     </style>
 
     <!-- 12. STRUCTURED DATA / SCHEMA -->
@@ -867,6 +901,7 @@
 
 
     <!-- 2. HERO SECTION -->
+    <main>
     <section class="hero">
 
         <div class="hero-content">
@@ -906,6 +941,11 @@
             <img
                 src="assets/gallery/portfolio/juhi4.webp"
                 alt="Luxury portfolio studio in Patna by House of Heena"
+                width="812" height="1761"
+                srcset="assets/service-images/juhi4-480.webp 480w,
+                        assets/gallery/portfolio/juhi4.webp 812w"
+                sizes="(max-width: 1000px) 100vw, 50vw"
+                fetchpriority="high"
             >
 
         </div>
@@ -922,7 +962,8 @@
                 <img
                     src="assets/gallery/portfolio/portfolio1.jpeg"
                     alt="Portfolio photoshoot at House of Heena studio in Patna"
-                    loading="lazy"
+                    width="591" height="1280"
+                    loading="lazy" decoding="async" fetchpriority="low"
                 >
             </div>
 
@@ -1071,7 +1112,11 @@
                     <img
                         src="assets/gallery/portfolio/juhi4.webp"
                         alt="Portfolio studio photoshoot in Patna by House of Heena"
-                        loading="lazy"
+                        width="812" height="1761"
+                        srcset="assets/service-images/juhi4-480.webp 480w,
+                                assets/gallery/portfolio/juhi4.webp 812w"
+                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(283px, calc(23vw - 12px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
@@ -1079,7 +1124,8 @@
                     <img
                         src="assets/gallery/portfolio/portfolio1.jpeg"
                         alt="Bridal portfolio photography in Phulwari Sharif Patna"
-                        loading="lazy"
+                        width="591" height="1280"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
@@ -1087,7 +1133,8 @@
                     <img
                         src="assets/gallery/portfolio/portfolio2.jpeg"
                         alt="Fashion and beauty shoot at House of Heena studio"
-                        loading="lazy"
+                        width="591" height="1280"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
@@ -1095,7 +1142,12 @@
                     <img
                         src="assets/gallery/portfolio/portfolio3.webp"
                         alt="Creative portfolio session in Patna by House of Heena"
-                        loading="lazy"
+                        width="1884" height="4080"
+                        srcset="assets/service-images/portfolio3-480.webp 480w,
+                                assets/service-images/portfolio3-800.webp 800w,
+                                assets/gallery/portfolio/portfolio3.webp 1884w"
+                        sizes="(max-width: 700px) 92vw, (max-width: 1000px) calc(46vw - 8px), min(283px, calc(23vw - 12px))"
+                        loading="lazy" decoding="async" fetchpriority="low"
                     >
                 </div>
 
@@ -1188,7 +1240,7 @@
 
             <div>
 
-                <div class="eyebrow" style="color:#ad8744;">
+                <div class="eyebrow">
                     Visit House of Heena
                 </div>
 
@@ -1327,6 +1379,8 @@
 
 
     <!-- FOOTER -->
+    </main>
+
     <footer>
 
         <div class="container footer-content">

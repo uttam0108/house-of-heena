@@ -89,12 +89,26 @@
     >
 
     <!-- Google Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
-        rel="stylesheet"
-    >
+    <link rel="preload" href="assets/service-fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/service-fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
 
     <style>
+        @font-face {
+            font-family: "DM Sans";
+            font-weight: 300 700;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/dm-sans.woff2") format("woff2");
+        }
+
+        @font-face {
+            font-family: "Playfair Display";
+            font-weight: 400 600;
+            font-style: normal;
+            font-display: swap;
+            src: url("assets/service-fonts/playfair-display.woff2") format("woff2");
+        }
+
 
         /* =========================================
            HOUSE OF HEENA
@@ -302,6 +316,7 @@
         }
 
         .hero-image img {
+            aspect-ratio: 3 / 2;
             width: 100%;
             height: 100%;
             object-fit: cover;
@@ -732,6 +747,22 @@
             }
         }
 
+        /* Keep the brighter accent on dark backgrounds. */
+        .intro-content .eyebrow,
+        .academy-benefits-heading .eyebrow,
+        .benefit-number,
+        .location .eyebrow,
+        .location .map-link {
+            color: #866831;
+        }
+
+        .academy-benefits-heading h2 span {
+            color: #aa823c;
+        }
+
+        .footer-text {
+            color: #7b7b7b;
+        }
     </style>
 
     <!-- STRUCTURED DATA -->
@@ -904,6 +935,7 @@
 
 
     <!-- HERO -->
+    <main>
     <section class="hero">
 
         <div class="hero-content">
@@ -950,6 +982,8 @@
             <img
                 src="assets/services/academy/academy.webp"
                 alt="Makeup Academy in Patna at House of Heena"
+                width="1536" height="1024"
+                fetchpriority="high"
             >
 
         </div>
@@ -966,7 +1000,8 @@
                 <img
                     src="assets/services/academy/academy.webp"
                     alt="Professional makeup course training at House of Heena Patna"
-                    loading="lazy"
+                    width="1536" height="1024"
+                    loading="lazy" decoding="async" fetchpriority="low"
                 >
             </div>
 
@@ -1189,7 +1224,7 @@
 
             <div>
 
-                <div class="eyebrow" style="color:#ad8744;">
+                <div class="eyebrow">
                     Visit House of Heena
                 </div>
 
@@ -1342,6 +1377,8 @@
 
 
     <!-- FOOTER -->
+    </main>
+
     <footer>
 
         <div class="container footer-content">
